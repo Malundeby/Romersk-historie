@@ -5,7 +5,8 @@ const VM=location.hostname==='vmscheduler.vercel.app';
 const AUTH=VM?'/romerskhistorie/auth':`https://${VERT}.neonauth.${SONE}/auth`, DATA=`https://${VERT}.apirest.${SONE}/rest/v1/bok`;
 const NAVN={lest:'Lest',leser:'Leser nå',vil_lese:'Vil lese'};
 const $=id=>document.getElementById(id);
-let boker=[], filter='alle', token='', utloper=0;
+let boker=[], filter='alle', sorter='tittel', token='', utloper=0, redigerer=null;
+try{if(localStorage.getItem('boksortering')==='forfatter')sorter='forfatter'}catch(e){}
 
 async function auth(sti,data){
   return fetch(`${AUTH}/${sti}${VM?'/':''}`,{method:data?'POST':'GET',credentials:'include',
@@ -28,37 +29,39 @@ async function api(sok='',method='GET',data){
   return r.json();
 }
 const meld=t=>{$('melding').textContent=t};
-function vis(inne){$('innlogging').hidden=inne;$('innhold').hidden=!inne;if(!inne)$('status').textContent='Leselista di'}
+function vis(inne){
+  $('innlogging').hidden=inne;$('innhold').hidden=$('leggtil').hidden=!inne;
+  if(!inne){$('status').textContent='';$('skjema').close()}
+}
 function feil(e,tekst){
   if(e instanceof Utlogget){vis(false);meld('Du er logget ut. Logg inn igjen.')}
   else{console.error(e);meld(tekst)}
 }
 const el=(navn,egenskaper={},...barn)=>{const e=Object.assign(document.createElement(navn),egenskaper);e.append(...barn);return e};
 
+const nb=(a,b)=>a.localeCompare(b,'nb',{sensitivity:'base',numeric:true});
+const tell=n=>`${n} ${n===1?'bok':'bøker'}`;
 function tegn(){
   const antall=s=>boker.filter(b=>b.status===s).length;
-  const n=antall('lest'), f=new Set(boker.filter(b=>b.status==='lest').map(b=>b.forfatter)).size;
-  $('status').textContent=n?`${n} ${n===1?'bok':'bøker'} lest av ${f} ${f===1?'forfatter':'forfattere'}`:'Ingen bøker lest ennå';
+  $('status').textContent=boker.length?`${tell(boker.length)}, ${antall('lest')} lest`:'';
   document.querySelectorAll('.filter button').forEach(k=>{
     const s=k.dataset.f; k.setAttribute('aria-pressed',s===filter);
     k.textContent=`${s==='alle'?'Alle':NAVN[s]} (${s==='alle'?boker.length:antall(s)})`;
   });
+  document.querySelectorAll('.sorter button').forEach(k=>k.setAttribute('aria-pressed',k.dataset.s===sorter));
+  $('forfattere').replaceChildren(...[...new Set(boker.map(b=>b.forfatter).filter(Boolean))].sort(nb).map(v=>el('option',{value:v})));
+  const synlige=boker.filter(b=>filter==='alle'||b.status===filter).sort((a,b)=>nb(a.tittel,b.tittel));
+  if(!synlige.length) return $('boker').replaceChildren(el('p',{className:'tom'},boker.length?'Ingen bøker her.':'Lista er tom. Trykk Legg til bok for å begynne.'));
+  if(sorter==='tittel') return $('boker').replaceChildren(el('ul',{},...synlige.map(b=>rad(b,true))));
+  // Store og små bokstaver regnes som samme forfatter. Bøker uten forfatter havner sist.
   const grupper=new Map();
-  for(const b of [...boker].sort((a,b)=>a.forfatter.localeCompare(b.forfatter,'nb')||a.tittel.localeCompare(b.tittel,'nb')))
-    (grupper.get(b.forfatter)||grupper.set(b.forfatter,[]).get(b.forfatter)).push(b);
-  $('forfattere').replaceChildren(...[...grupper.keys()].map(v=>el('option',{value:v})));
-  const ut=[];
-  for(const [forfatter,liste] of grupper){
-    const synlige=liste.filter(b=>filter==='alle'||b.status===filter);
-    if(!synlige.length) continue;
-    ut.push(el('section',{className:'forfatter'},
-      el('h2',{},forfatter),
-      el('ul',{},...synlige.map(rad))));
-  }
-  if(!ut.length) ut.push(el('p',{className:'tom'},boker.length?'Ingen bøker her.':'Lista er tom. Legg til den første boka over.'));
-  $('boker').replaceChildren(...ut);
+  for(const b of synlige){const n=(b.forfatter||'').toLocaleLowerCase('nb');grupper.has(n)?grupper.get(n).push(b):grupper.set(n,[b])}
+  $('boker').replaceChildren(...[...grupper.keys()].sort((a,b)=>!a-!b||nb(a,b)).map(n=>{
+    const l=grupper.get(n);
+    return el('section',{className:'forfatter'},el('h2',{},l[0].forfatter||'Uten forfatter',el('span',{},tell(l.length))),el('ul',{},...l.map(b=>rad(b,false))));
+  }));
 }
-function rad(b){
+function rad(b,medForfatter){
   const valg=el('select',{},...Object.entries(NAVN).map(([v,t])=>el('option',{value:v,textContent:t,selected:v===b.status})));
   valg.setAttribute('aria-label',`Status for ${b.tittel}`);
   valg.onchange=async()=>{
@@ -66,16 +69,21 @@ function rad(b){
     catch(e){feil(e,'Endringen ble ikke lagret. Prøv igjen.')}
     tegn();
   };
-  const fjern=el('button',{type:'button',className:'lenke',textContent:'Fjern'});
-  fjern.setAttribute('aria-label',`Fjern ${b.tittel}`);
-  fjern.onclick=async()=>{
-    if(!fjern.dataset.sikker){fjern.dataset.sikker=1;fjern.textContent='Fjern for godt?';fjern.removeAttribute('aria-label');return}
-    try{await api(`?id=eq.${b.id}`,'DELETE');boker=boker.filter(x=>x!==b);meld(`${b.tittel} er fjernet.`)}
-    catch(e){feil(e,'Boka ble ikke fjernet. Prøv igjen.')}
-    tegn();
-  };
-  fjern.onblur=()=>{delete fjern.dataset.sikker;fjern.textContent='Fjern';fjern.setAttribute('aria-label',`Fjern ${b.tittel}`)};
-  return el('li',{className:b.status},el('span',{className:'tittel'},b.tittel),valg,fjern);
+  const endre=el('button',{type:'button',className:'lenke',textContent:'Endre',onclick:()=>apne(b)});
+  endre.setAttribute('aria-label',`Endre ${b.tittel}`);
+  return el('li',{className:`bok ${b.status}`},el('span',{className:'tittel'},b.tittel),...(medForfatter?[el('span',{className:'av'},b.forfatter||'')]:[]),valg,endre);
+}
+// Samme skjema brukes til å legge til (b=null) og endre
+function apne(b){
+  redigerer=b; const s=$('bokskjema'); s.reset(); $('skjemafeil').textContent='';
+  if(b){s.tittel.value=b.tittel;s.forfatter.value=b.forfatter||'';s.elements.status.value=b.status}
+  $('skjematittel').textContent=b?'Endre bok':'Legg til bok'; $('lagre').textContent=b?'Lagre':'Legg til';
+  $('fjern').hidden=!b; $('fjern').textContent='Fjern boka'; delete $('fjern').dataset.sikker;
+  $('skjema').showModal(); s.tittel.focus();
+}
+function skjemafeil(e,tekst){
+  if(e instanceof Utlogget) return feil(e);
+  console.error(e); $('skjemafeil').textContent=tekst;
 }
 async function last(){boker=await api('?select=id,forfatter,tittel,status');meld('');vis(true);tegn()}
 
@@ -93,13 +101,28 @@ $('innlogging').onsubmit=async e=>{
     else feil(x,'Klarte ikke å hente lista. Prøv igjen.');
   }
 };
-$('ny').onsubmit=async e=>{
+$('leggtil').onclick=()=>apne(null);
+$('avbryt').onclick=()=>$('skjema').close();
+$('bokskjema').onsubmit=async e=>{
   e.preventDefault();
   const d=Object.fromEntries([...new FormData(e.target)].map(([k,v])=>[k,v.trim()]));
-  if(!d.forfatter||!d.tittel) return meld('Skriv både forfatter og tittel.');
-  try{const [b]=await api('','POST',d);boker.push(b);filter='alle';e.target.reset();e.target.forfatter.focus();meld(`${b.tittel} er lagt til.`);tegn()}
-  catch(x){feil(x,'Boka ble ikke lagret. Prøv igjen.')}
+  if(!d.tittel){$('skjemafeil').textContent='Skriv en tittel.';return}
+  d.forfatter||=null; $('lagre').disabled=true;
+  try{
+    const [b]=await api(redigerer?`?id=eq.${redigerer.id}`:'',redigerer?'PATCH':'POST',d);
+    if(!b) throw new Error('ingen rad');
+    if(redigerer) Object.assign(redigerer,b); else{boker.push(b);filter='alle'}
+    meld(`${b.tittel} er ${redigerer?'lagret':'lagt til'}.`); $('skjema').close(); tegn();
+  }catch(x){skjemafeil(x,'Boka ble ikke lagret. Prøv igjen.')}
+  finally{$('lagre').disabled=false}
 };
+$('fjern').onclick=async()=>{
+  const k=$('fjern'), b=redigerer;
+  if(!k.dataset.sikker){k.dataset.sikker=1;k.textContent='Fjern for godt?';return}
+  try{await api(`?id=eq.${b.id}`,'DELETE');boker=boker.filter(x=>x!==b);meld(`${b.tittel} er fjernet.`);$('skjema').close();tegn()}
+  catch(x){skjemafeil(x,'Boka ble ikke fjernet. Prøv igjen.')}
+};
+document.querySelectorAll('.sorter button').forEach(k=>k.onclick=()=>{sorter=k.dataset.s;try{localStorage.setItem('boksortering',sorter)}catch(e){}tegn()});
 document.querySelectorAll('.filter button').forEach(k=>k.onclick=()=>{filter=k.dataset.f;tegn()});
 $('ut').onclick=async()=>{
   try{const r=await auth('sign-out',{});if(!r.ok)throw new Error('ut '+r.status);token='';boker=[];vis(false);meld('Du er logget ut.')}

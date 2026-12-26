@@ -6,14 +6,15 @@
 <title>Leseliste | Romersk historie</title>
 <meta name="description" content="Oversikt over romerske forfattere og bøker jeg har lest.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2397261b'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%23e3a92b'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="stil.css?v=3">
+<link rel="stylesheet" href="stil.css?v=4">
 </head>
 <body>
-<header class="topp">
+<header class="lav">
 <div class="linje"><p class="navn">Romersk historie</p><nav class="faner" aria-label="Sider"><a href="./" aria-current="page">Leseliste</a><a href="les.html">Les tekster</a></nav></div>
-<div class="tavle"><h1 class="status" id="status">Leselista di</h1></div>
+<picture><source media="(min-width:44.01rem)" srcset="bilder/bred.webp" width="2560" height="512"><img class="soyler" src="bilder/soyler.webp" srcset="bilder/soyler-1200.webp 1200w, bilder/soyler.webp 2400w" sizes="100vw" width="2400" height="840" alt=""></picture>
 </header>
 <main class="liste">
+<div class="tittellinje"><div><h1>Leseliste</h1><p id="status"></p></div><button type="button" class="hoved" id="leggtil" hidden>Legg til bok</button></div>
 <p id="melding" role="status"></p>
 <noscript><p>Leselista trenger JavaScript.</p></noscript>
 
@@ -21,30 +22,39 @@
 <h2>Logg inn for å se lista</h2>
 <label>E-post<input name="email" type="email" autocomplete="username" required></label>
 <label>Passord<input name="password" type="password" autocomplete="current-password" minlength="8" required></label>
-<div><button class="hoved">Logg inn</button></div>
+<button class="hoved">Logg inn</button>
 </form>
 
 <div id="innhold" hidden>
-<form id="ny">
-<h2>Legg til en bok</h2>
-<div class="felt">
-<label>Forfatter<input name="forfatter" list="forfattere" maxlength="200" autocomplete="off" required></label>
-<label>Tittel<input name="tittel" maxlength="300" autocomplete="off" required></label>
-<label>Status<select name="status"><option value="vil_lese">Vil lese</option><option value="leser">Leser nå</option><option value="lest">Lest</option></select></label>
-<button class="hoved">Legg til</button>
+<div class="verktoy">
+<div class="velg filter" role="group" aria-label="Vis">
+<button type="button" data-f="alle">Alle</button>
+<button type="button" data-f="lest">Lest</button>
+<button type="button" data-f="leser">Leser nå</button>
+<button type="button" data-f="vil_lese">Vil lese</button>
 </div>
-<datalist id="forfattere"></datalist>
-</form>
-<div class="filter" role="group" aria-label="Vis">
-<button type="button" data-f="alle" aria-pressed="true">Alle</button>
-<button type="button" data-f="lest" aria-pressed="false">Lest</button>
-<button type="button" data-f="leser" aria-pressed="false">Leser nå</button>
-<button type="button" data-f="vil_lese" aria-pressed="false">Vil lese</button>
+<div class="velg sorter" role="group" aria-label="Sorter etter">
+<span class="ledetekst" aria-hidden="true">Sorter etter</span>
+<button type="button" data-s="tittel">Tittel</button>
+<button type="button" data-s="forfatter">Forfatter</button>
+</div>
 </div>
 <div id="boker"></div>
-<p><button type="button" class="lenke" id="ut">Logg ut</button></p>
+<button type="button" class="lenke" id="ut">Logg ut</button>
 </div>
 </main>
-<script src="liste.js?v=2"></script>
+
+<dialog id="skjema" aria-labelledby="skjematittel">
+<form id="bokskjema">
+<h2 id="skjematittel">Legg til bok</h2>
+<label>Tittel<input name="tittel" maxlength="300" autocomplete="off" required></label>
+<label>Forfatter (valgfritt)<input name="forfatter" list="forfattere" maxlength="200" autocomplete="off"></label>
+<label>Status<select name="status"><option value="vil_lese">Vil lese</option><option value="leser">Leser nå</option><option value="lest">Lest</option></select></label>
+<p class="skjemafeil" id="skjemafeil" role="alert"></p>
+<div class="knapper"><button class="hoved" id="lagre">Legg til</button><button type="button" class="lenke" id="avbryt">Avbryt</button><button type="button" class="lenke" id="fjern">Fjern boka</button></div>
+</form>
+<datalist id="forfattere"></datalist>
+</dialog>
+<script src="liste.js?v=3"></script>
 </body>
 </html>

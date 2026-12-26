@@ -6,4 +6,6 @@ Siden er ren HTML, CSS og JavaScript uten byggesteg, og publiseres med GitHub Pa
 
 Latinsk tekst: Perseus Digital Library, CC BY-SA 4.0. Skrifter: Alegreya, Alegreya Sans og Cinzel, se lisensene i mappen fonter.
 
+Søylene og marmoren i mappen bilder er egne 3D bilder laget i Blender.
+
 Registrering av nye brukere er slått av i Neon Auth.
