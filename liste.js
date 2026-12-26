@@ -81,15 +81,11 @@ async function last(){boker=await api('?select=id,forfatter,tittel,status');meld
 
 $('innlogging').onsubmit=async e=>{
   e.preventDefault();
-  const ny=e.submitter?.value==='ny', d=Object.fromEntries(new FormData(e.target));
-  meld(ny?'Lager konto …':'Logger inn …');
+  const d=Object.fromEntries(new FormData(e.target));
+  meld('Logger inn …');
   try{
-    const r=await auth(ny?'sign-up/email':'sign-in/email',ny?{...d,name:d.email.split('@')[0]}:d);
-    if(!r.ok){
-      const {code=''}=await r.json().catch(()=>({}));
-      return meld(ny?(/EXIST/.test(code)?'Det finnes allerede en konto med denne adressen. Logg inn.':/SIGN_?UP|DISABLED/.test(code)?'Nye kontoer er slått av.':'Kontoen ble ikke laget. Passordet må ha minst åtte tegn.')
-        :r.status===401?'Feil e-post eller passord.':'Innloggingen virket ikke. Prøv igjen.');
-    }
+    const r=await auth('sign-in/email',d);
+    if(!r.ok) return meld(r.status===401?'Feil e-post eller passord.':'Innloggingen virket ikke. Prøv igjen.');
   }catch(x){console.error(x);return meld('Får ikke kontakt med serveren. Sjekk nettet og prøv igjen.')}
   try{await last();e.target.reset()}
   catch(x){

@@ -1,11 +1,12 @@
 @font-face{font-family:Alegreya;src:url(fonter/alegreya-latin-wght-normal.woff2) format("woff2");font-weight:400 900;font-display:swap}
 @font-face{font-family:"Alegreya Sans";src:url(fonter/alegreya-sans-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Alegreya Sans";src:url(fonter/alegreya-sans-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Cinzel;src:url(fonter/cinzel-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
 
-/* Farger fra romersk veggmaleri: gul oker og egyptisk blått */
-:root{--oker:#e3a92b;--blaa:#173f7a;--grunn:#fff;--tekst:#1c2430;--dempet:#53606f;--strek:#c9d2dc;--lys:#fbedc8;--lenke:#173f7a;
+/* Farger fra veggene i Pompeii: sinoberrødt felt, sort sokkel, gul oker og egyptisk blått */
+:root{--oker:#e3a92b;--vegg:#97261b;--sort:#1d1514;--marmor:#eceef0;--mynje:#9c2016;--blaa:#173f7a;--grunn:#fff;--tekst:#1c2430;--dempet:#53606f;--strek:#c9d2dc;--lys:#fbedc8;--lenke:#173f7a;--rubrikk:#97261b;
 --kant:clamp(1.25rem,5vw,5rem);color-scheme:light dark}
-@media(prefers-color-scheme:dark){:root{--grunn:#10233f;--tekst:#eaf0f7;--dempet:#aebccd;--strek:#38506f;--lys:#234268;--lenke:#f0bf55}}
+@media(prefers-color-scheme:dark){:root{--grunn:#1f1716;--tekst:#f3eeec;--dempet:#c4b8b4;--strek:#57423e;--lys:#3d2a26;--lenke:#f0bf55;--rubrikk:#f0bf55}}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
 body{margin:0;background:var(--grunn);color:var(--tekst);font:1.1875rem/1.55 Alegreya,Georgia,serif}
@@ -15,16 +16,28 @@ a{color:var(--lenke)}
 .hopp{position:absolute;left:-99rem}
 .hopp:focus{left:1rem;top:1rem;background:#fff;color:#173f7a;padding:.5rem 1rem;z-index:9}
 
-.topp{background:var(--oker);color:var(--blaa);padding:1.5rem var(--kant) clamp(2rem,5vw,4rem)}
-.topp :focus-visible{outline-color:var(--blaa)}
-.navn{font:700 1.125rem "Alegreya Sans",sans-serif}
-.sitat{font-size:clamp(2.5rem,7.2vw,6.25rem);font-weight:800;line-height:.95;letter-spacing:-.025em;margin:clamp(2rem,5vw,4rem) 0 1.25rem;max-width:11.5em;text-wrap:balance}
-.norsk{font-size:clamp(1.25rem,2.2vw,1.75rem);line-height:1.35;max-width:32em}
-.topp h1{font:400 1.1875rem/1.45 "Alegreya Sans",sans-serif;max-width:27em;margin-top:clamp(2rem,5vw,4rem)}
+.topp{background:var(--vegg);color:#fff;padding:1.5rem var(--kant) clamp(1.75rem,4vw,3rem)}
+.topp :focus-visible{outline-color:var(--oker)}
+.navn{font:600 1.1875rem Cinzel,Georgia,serif;color:#f6cf73}
+/* Tabula ansata: marmortavle med svalehaleformede håndtak. Bokstavene er malt røde, slik romerne gjorde. */
+.tavle{--ore:clamp(.8rem,3vw,2.5rem);position:relative;margin:clamp(2rem,5vw,3.75rem) var(--ore) 0;padding:clamp(1.75rem,4.5vw,3.5rem) clamp(1rem,4vw,3.5rem);background:var(--marmor);color:#2b2422;text-align:center;box-shadow:inset 0 0 0 .4rem var(--marmor),inset 0 0 0 calc(.4rem + 2px) #aeb4ba}
+.tavle::before,.tavle::after{content:"";position:absolute;top:22%;bottom:22%;width:var(--ore);background:#d9dde0}
+.tavle::before{right:100%;clip-path:polygon(0 0,100% 28%,100% 72%,0 100%)}
+.tavle::after{left:100%;clip-path:polygon(0 28%,100% 0,100% 100%,0 72%)}
+.sitat,.topp .status{font:600 clamp(1.5rem,4.6vw,3.75rem)/1.28 Cinzel,Georgia,serif;color:var(--mynje);text-shadow:0 1px 0 #fff;text-wrap:balance}
+.sitat{text-transform:uppercase}
+.norsk{font-size:clamp(1.1875rem,2vw,1.5rem);line-height:1.35;margin-top:1rem}
+.skjult{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.topp h1{font:400 1.1875rem/1.45 "Alegreya Sans",sans-serif;margin-top:clamp(1.75rem,4vw,2.75rem)}
 
-.oversikt{background:var(--blaa);padding:1rem var(--kant)}
+/* Meanderbord som i sorthvite gulvmosaikker */
+.topp::after,footer::before{content:"";display:block;height:32px;background:#f4f4f2 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Cpath d='M0 28H32M4 28V4H28V20H12V12H22' fill='none' stroke='%231d1514' stroke-width='4'/%3E%3C/svg%3E") 0 0/32px 32px repeat-x}
+.topp{padding-bottom:0}
+.topp::after{margin:clamp(1.75rem,4vw,3rem) calc(-1*var(--kant)) 0}
+
+.oversikt{background:var(--sort);padding:1rem var(--kant)}
 .oversikt ol{list-style:none}
-.oversikt li+li{border-top:1px solid #4a6ea5}
+.oversikt li+li{border-top:1px solid #7a5a24}
 .oversikt a{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 2rem;padding:.75rem 0;color:#fff;text-decoration:none;font-size:1.375rem}
 .oversikt a:hover span:first-child{text-decoration:underline;text-underline-offset:.2em}
 .oversikt :focus-visible{outline-color:var(--oker)}
@@ -34,9 +47,9 @@ a{color:var(--lenke)}
 .valg button{font:400 1.0625rem "Alegreya Sans",sans-serif;color:var(--dempet);background:none;border:0;border-bottom:4px solid transparent;padding:.8rem 0 .6rem;cursor:pointer}
 .valg button[aria-pressed=true]{color:var(--tekst);font-weight:700;border-color:var(--oker)}
 
-.brev{padding:clamp(3rem,7vw,6rem) var(--kant) 0;max-width:84rem}
+.brev{padding:clamp(3rem,7vw,6rem) var(--kant) 0 max(var(--kant),4.5rem);max-width:84rem}
 .brev header{max-width:38rem;margin-bottom:2rem}
-.brev h2{font-size:clamp(1.875rem,4vw,3rem);line-height:1.08;font-weight:800;letter-spacing:-.015em;text-wrap:balance}
+.brev h2{font:600 clamp(1.625rem,3.4vw,2.5rem)/1.2 Cinzel,Georgia,serif;color:var(--rubrikk);text-wrap:balance}
 .sted{font:700 1.125rem/1.5 "Alegreya Sans",sans-serif;margin:.6rem 0 1rem}
 .bakgrunn{font:400 1.125rem/1.5 "Alegreya Sans",sans-serif;color:var(--dempet)}
 .par{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,4rem);padding:.45rem .75rem;margin:0 -.75rem}
@@ -44,16 +57,21 @@ a{color:var(--lenke)}
 .par [lang=la]{font-weight:500;hyphens:auto}
 .par:hover{background:var(--lys)}
 .hilsen{margin-bottom:.75rem}
-.utelatt{color:var(--dempet);padding:.3rem 0}
+.par{position:relative}
+.par[data-del]:not(.hilsen + .par){margin-top:1.1rem}
+.par[data-del]::before{content:attr(data-del);position:absolute;right:100%;top:.72rem;font:600 .9375rem/1.4 Cinzel,Georgia,serif;color:var(--rubrikk)}
 .kilde{font:400 1rem "Alegreya Sans",sans-serif;color:var(--dempet);margin-top:1.25rem}
 [data-vis=latin] .par,[data-vis=norsk] .par{grid-template-columns:1fr}
 [data-vis=latin] .par p:not([lang]),[data-vis=norsk] .par [lang=la]{display:none}
 
-footer{margin-top:clamp(4rem,9vw,7rem);padding:2rem var(--kant) 3rem;border-top:1px solid var(--strek);font:400 1rem/1.5 "Alegreya Sans",sans-serif;color:var(--dempet)}
+footer{margin-top:clamp(4rem,9vw,7rem);padding:0 var(--kant) 3rem;font:400 1rem/1.5 "Alegreya Sans",sans-serif;color:var(--dempet)}
+footer::before{margin:0 calc(-1*var(--kant)) 2rem}
 footer p{max-width:44rem}
 footer p+p{margin-top:.75rem}
 @media(max-width:44rem){
+.brev{padding-inline:var(--kant)}
 .par{grid-template-columns:1fr;gap:.2rem;padding-block:.65rem}
+.par[data-del]::before{position:static}
 [data-vis=begge] .par p:not([lang]){color:var(--dempet)}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -61,23 +79,22 @@ footer p+p{margin-top:.75rem}
 /* Faner */
 .linje{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.5rem 2rem}
 .faner{display:flex;gap:1.5rem;font:400 1.1875rem "Alegreya Sans",sans-serif}
-.faner a{color:var(--blaa);text-decoration:none;padding:.35rem 0;border-bottom:4px solid transparent}
-.faner a:hover{border-color:#173f7a66}
-.faner a[aria-current]{font-weight:700;border-color:var(--blaa)}
+.faner a{color:#fff;text-decoration:none;padding:.35rem 0;border-bottom:4px solid transparent}
+.faner a:hover{border-color:#ffffff66}
+.faner a[aria-current]{font-weight:700;border-color:var(--oker)}
 
 /* Leseliste */
 [hidden]{display:none!important}
-.topp .status{font:800 clamp(2.25rem,6vw,4.75rem)/1 Alegreya,Georgia,serif;letter-spacing:-.02em;max-width:14em;margin-top:clamp(2rem,5vw,4rem);text-wrap:balance}
+.topp .status{margin:0}
 .liste{padding:1.5rem var(--kant) 4rem;max-width:72rem}
-.liste h2{font-size:1.625rem;line-height:1.2;font-weight:800}
-#melding{min-height:1.75rem;font:400 1.125rem/1.55 "Alegreya Sans",sans-serif}
+.liste h2{font:600 1.4375rem/1.3 Cinzel,Georgia,serif;color:var(--rubrikk)}
+#melding{min-height:1.75rem;margin-bottom:.75rem;font:400 1.125rem/1.55 "Alegreya Sans",sans-serif}
 .liste label{display:block;font:400 1.0625rem/1.4 "Alegreya Sans",sans-serif}
 .liste input,.liste select{display:block;width:100%;font:400 1.1875rem "Alegreya Sans",sans-serif;color:var(--tekst);background:var(--grunn);border:1px solid var(--dempet);border-radius:2px;padding:.55rem .6rem;min-height:2.9rem;margin-top:.2rem}
-.hoved{font:700 1.1875rem "Alegreya Sans",sans-serif;background:var(--oker);color:#12305e;border:0;border-radius:2px;padding:.55rem 1.4rem;min-height:2.9rem;cursor:pointer}
+.hoved{font:700 1.1875rem "Alegreya Sans",sans-serif;background:var(--oker);color:var(--sort);border:0;border-radius:2px;padding:.55rem 1.4rem;min-height:2.9rem;cursor:pointer}
 .hoved:hover{background:#f0bf55}
 .lenke{font:400 1.0625rem "Alegreya Sans",sans-serif;background:none;border:0;color:var(--lenke);text-decoration:underline;text-underline-offset:.2em;padding:.6rem 0;cursor:pointer}
 #innlogging{display:grid;gap:1rem;max-width:24rem}
-.knapper{display:flex;gap:1.5rem;align-items:center}
 .felt{display:grid;grid-template-columns:1fr 1.4fr 9rem auto;gap:1rem;align-items:end;margin-top:.75rem}
 .filter{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;margin:2.5rem 0 1rem;border-bottom:1px solid var(--strek)}
 .filter button{font:400 1.0625rem "Alegreya Sans",sans-serif;color:var(--dempet);background:none;border:0;border-bottom:4px solid transparent;padding:.6rem 0 .4rem;cursor:pointer}
