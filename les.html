@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Les tekster | Romersk historie</title>
-<meta name="description" content="Romerske brev på latin og norsk.">
+<meta name="description" content="Romerske brev og taler på latin og norsk.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2397261b'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%23e3a92b'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="stil.css?v=4">
 </head>
 <body>
-<a class="hopp" href="#brevene">Gå til brevene</a>
+<a class="hopp" href="#brevene">Gå til tekstene</a>
 <header>
 <div class="linje"><p class="navn">Romersk historie</p><nav class="faner" aria-label="Sider"><a href="./">Leseliste</a><a href="les.html" aria-current="page">Les tekster</a></nav></div>
 <img class="soyler" src="bilder/soyler.webp" srcset="bilder/soyler-1200.webp 1200w, bilder/soyler.webp 2400w" sizes="100vw" width="2400" height="840" alt="">
@@ -17,19 +17,37 @@
 <p lang="la">Numquam sero te venisse putabo, si salvus veneris.</p>
 <p class="norsk">Jeg kommer aldri til å synes du kom for sent, om du bare kommer frisk.</p>
 </blockquote>
-<h1>Cicero til Tiro, 49 f.Kr. Her kan du lese romerske brev på latin og norsk.</h1></div>
+<h1>Cicero til Tiro, 49 f.Kr. Her kan du lese romerske brev og taler på latin og norsk.</h1></div>
 </header>
-<nav class="oversikt" aria-label="Brevene">
-<div class="sorter velg" role="group" aria-label="Sorter brevene">
+<nav class="oversikt" aria-label="Tekstene">
+<div class="sorter velg" role="group" aria-label="Sorter tekstene">
 <button type="button" data-s="tid" aria-pressed="true">Kronologisk</button>
 <button type="button" data-s="forfatter" aria-pressed="false">Per forfatter</button>
 </div>
+<div class="slag velg" role="group" aria-label="Vis">
+<button type="button" data-t="alle" aria-pressed="true">Alle</button>
+<button type="button" data-t="brev" aria-pressed="false">Brev</button>
+<button type="button" data-t="tale" aria-pressed="false">Taler</button>
+</div>
 <ol id="brevliste">
-<li data-forfatter="Cicero" data-tid="-58.0429"><a href="#brundisium-58"><span>Til Terentia, på vei i eksil <span class="av">Cicero</span></span><span class="nar">Brundisium, 29. april 58 f.Kr.</span></a></li>
-<li data-forfatter="Cicero" data-tid="-49.0127"><a href="#capua-49"><span>Til Tiro, mens borgerkrigen bryter ut <span class="av">Cicero</span></span><span class="nar">Capua, 27. januar 49 f.Kr.</span></a></li>
-<li data-forfatter="Cicero" data-tid="-47.1001"><a href="#venusia-47"><span>Til Terentia, om et kar til badet <span class="av">Cicero</span></span><span class="nar">Nær Venusia, 1. oktober 47 f.Kr.</span></a></li>
-<li data-forfatter="Plinius den yngre" data-tid="112.01"><a href="#plinius-96"><span>Plinius spør keiser Trajan om de kristne <span class="av">Plinius den yngre</span></span><span class="nar">Bithynia og Pontos, omkring 112 e.Kr.</span></a></li>
-<li data-forfatter="Trajan" data-tid="112.02"><a href="#trajan-97"><span>Trajan svarer Plinius <span class="av">Trajan</span></span><span class="nar">Omkring 112 e.Kr.</span></a></li>
+<li data-slag="tale" data-forfatter="Cicero" data-tid="-70.1001"><a href="#verres-70"><span>Mot Verres: «Civis Romanus sum» <span class="av">Cicero</span></span><span class="nar">Skrevet i 70 f.Kr., aldri framført</span></a></li>
+<li data-slag="tale" data-forfatter="Cicero" data-tid="-63.1108"><a href="#catilina-63"><span>Mot Catilina: «O tider, o seder!» <span class="av">Cicero</span></span><span class="nar">Roma, 7. eller 8. november 63 f.Kr.</span></a></li>
+<li data-slag="tale" data-forfatter="Cicero" data-tid="-62.01"><a href="#archias-62"><span>For Archias: hva bøkene gir oss <span class="av">Cicero</span></span><span class="nar">Roma, 62 f.Kr.</span></a></li>
+<li data-slag="brev" data-forfatter="Cicero" data-tid="-58.0429"><a href="#brundisium-58"><span>Til Terentia, på vei i eksil <span class="av">Cicero</span></span><span class="nar">Brundisium, 29. april 58 f.Kr.</span></a></li>
+<li data-slag="brev" data-forfatter="Cicero" data-tid="-49.0127"><a href="#capua-49"><span>Til Tiro, mens borgerkrigen bryter ut <span class="av">Cicero</span></span><span class="nar">Capua, 27. januar 49 f.Kr.</span></a></li>
+<li data-slag="brev" data-forfatter="Cæsar" data-tid="-49.0305"><a href="#corfinium-49"><span>Cæsar til Oppius og Cornelius: en ny måte å seire på <span class="av">Cæsar</span></span><span class="nar">På reise, omkring 5. mars 49 f.Kr.</span></a></li>
+<li data-slag="brev" data-forfatter="Cicero" data-tid="-47.1001"><a href="#venusia-47"><span>Til Terentia, om et kar til badet <span class="av">Cicero</span></span><span class="nar">Nær Venusia, 1. oktober 47 f.Kr.</span></a></li>
+<li data-slag="brev" data-forfatter="Servius Sulpicius Rufus" data-tid="-45.0315"><a href="#athen-45"><span>Servius trøster Cicero etter at Tullia døde <span class="av">Servius Sulpicius Rufus</span></span><span class="nar">Athen, midten av mars 45 f.Kr.</span></a></li>
+<li data-slag="brev" data-forfatter="Cicero" data-tid="-45.0415"><a href="#ficulea-45"><span>Cicero svarer Servius: sorgen over Tullia <span class="av">Cicero</span></span><span class="nar">Atticus’ landsted ved Ficulea, midten av april 45 f.Kr.</span></a></li>
+<li data-slag="brev" data-forfatter="Cicero" data-tid="-45.1219"><a href="#puteoli-45"><span>Til Atticus: Cæsar kommer på middag <span class="av">Cicero</span></span><span class="nar">Nær Puteoli, 19. desember 45 f.Kr.</span></a></li>
+<li data-slag="brev" data-forfatter="Cicero" data-tid="-44.0315"><a href="#idus-44"><span>Til Basilus: gratulerer <span class="av">Cicero</span></span><span class="nar">Roma, trolig 15. mars 44 f.Kr.</span></a></li>
+<li data-slag="tale" data-forfatter="Cicero" data-tid="-44.1024"><a href="#filippisk-44"><span>Mot Antonius: «Jeg skal ikke frykte dine sverd» <span class="av">Cicero</span></span><span class="nar">Skrevet høsten 44 f.Kr., aldri framført</span></a></li>
+<li data-slag="brev" data-forfatter="Seneca" data-tid="63.01"><a href="#seneca-1"><span>Seneca til Lucilius: ta vare på tiden <span class="av">Seneca</span></span><span class="nar">Omkring 63 e.Kr.</span></a></li>
+<li data-slag="brev" data-forfatter="Seneca" data-tid="64.01"><a href="#seneca-47"><span>Seneca til Lucilius: slaver er mennesker <span class="av">Seneca</span></span><span class="nar">Omkring 64 e.Kr.</span></a></li>
+<li data-slag="brev" data-forfatter="Plinius den yngre" data-tid="107.01"><a href="#plinius-616"><span>Plinius til Tacitus: onkelen som døde under Vesuv <span class="av">Plinius den yngre</span></span><span class="nar">Omkring 107 e.Kr., om hendelser i år 79</span></a></li>
+<li data-slag="brev" data-forfatter="Plinius den yngre" data-tid="107.02"><a href="#plinius-620"><span>Plinius til Tacitus: flukten fra Misenum <span class="av">Plinius den yngre</span></span><span class="nar">Omkring 107 e.Kr., om hendelser i år 79</span></a></li>
+<li data-slag="brev" data-forfatter="Plinius den yngre" data-tid="112.01"><a href="#plinius-96"><span>Plinius spør keiser Trajan om de kristne <span class="av">Plinius den yngre</span></span><span class="nar">Bithynia og Pontos, omkring 112 e.Kr.</span></a></li>
+<li data-slag="brev" data-forfatter="Trajan" data-tid="112.02"><a href="#trajan-97"><span>Trajan svarer Plinius <span class="av">Trajan</span></span><span class="nar">Omkring 112 e.Kr.</span></a></li>
 </ol></nav>
 <div class="valg velg" role="group" aria-label="Språk">
 <button type="button" data-v="begge" aria-pressed="true">Begge språk</button>
@@ -37,6 +55,76 @@
 <button type="button" data-v="norsk" aria-pressed="false">Bare norsk</button>
 </div>
 <main id="brevene">
+<article class="brev" id="verres-70">
+<header>
+<h2>Mot Verres: «Civis Romanus sum»</h2>
+<p class="sted">Skrevet i 70 f.Kr., aldri framført</p>
+<p class="bakgrunn">Gaius Verres plyndret Sicilia da han var guvernør. Cicero førte saken mot ham, og Verres dro i eksil før rettssaken var ferdig. Cicero ga ut resten av anklagen som en skrevet tale. Her forteller han om Gavius, en romersk borger som ble pisket og korsfestet i Messana.</p>
+</header>
+<div class="tekst">
+<div class="par" data-del="CLXI"><p lang="la">Agit hominibus gratias et eorum benivolentiam erga se diligentiamque conlaudat.</p><p>Han takker mennene og roser dem for velviljen og iveren de har vist ham.</p></div>
+<div class="par"><p lang="la">Ipse inflammatus scelere et furore in forum venit; ardebant oculi, toto ex ore crudelitas eminebat.</p><p>Selv kommer han til torget, opphisset av ondskap og raseri. Øynene brant, og grusomheten lyste av hele ansiktet.</p></div>
+<div class="par"><p lang="la">Exspectabant omnes quo tandem progressurus aut quidnam acturus esset, cum repente hominem proripi atque in foro medio nudari ac deligari et virgas expediri iubet.</p><p>Alle ventet på hvor langt han ville gå og hva han ville gjøre. Da ga han plutselig ordre om at mannen skulle slepes fram, kles naken og bindes midt på torget, og at riset skulle gjøres klart.</p></div>
+<div class="par"><p lang="la">Clamabat ille miser se civem esse Romanum, municipem Consanum;</p><p>Den stakkars mannen ropte at han var romersk borger, fra byen Consa,</p></div>
+<div class="par"><p lang="la">meruisse cum L. Raecio, splendidissimo equite Romano, qui Panhormi negotiaretur, ex quo haec Verres scire posset.</p><p>og at han hadde tjenestegjort sammen med Lucius Raecius, en høyt ansett romersk ridder som drev forretninger i Palermo. Av ham kunne Verres få vite at det var sant.</p></div>
+<div class="par"><p lang="la">Tum iste, se comperisse eum speculandi causa in Siciliam a ducibus fugitivorum esse missum; cuius rei neque index neque vestigium aliquod neque suspicio cuiquam esset ulla;</p><p>Da sa Verres at han hadde funnet ut at mannen var sendt til Sicilia som spion av lederne for de rømte slavene. Det fantes verken angiver, spor eller den minste mistanke hos noen om det.</p></div>
+<div class="par"><p lang="la">deinde iubet undique hominem vehementissime verberari.</p><p>Så ga han ordre om at mannen skulle piskes så hardt som mulig fra alle kanter.</p></div>
+<div class="par" data-del="CLXII"><p lang="la">Caedebatur virgis in medio foro Messanae civis Romanus, iudices,</p><p>Midt på torget i Messana ble en romersk borger pisket med ris, dommere.</p></div>
+<div class="par"><p lang="la">cum interea nullus gemitus, nulla vox alia illius miseri inter dolorem crepitumque plagarum audiebatur nisi haec, «Civis Romanus sum».</p><p>Og hele tiden, midt i smerten og lyden av slagene, hørte man ikke et stønn og ikke et annet ord fra den stakkars mannen enn dette: «Jeg er romersk borger.»</p></div>
+<div class="par"><p lang="la">Hac se commemoratione civitatis omnia verbera depulsurum cruciatumque a corpore deiecturum arbitrabatur;</p><p>Han trodde at når han minnet om borgerretten sin, ville det stanse alle slagene og ta torturen bort fra kroppen hans.</p></div>
+<div class="par"><p lang="la">is non modo hoc non perfecit, ut virgarum vim deprecaretur, sed cum imploraret saepius usurparetque nomen civitatis, crux, – crux, inquam, – infelici et aerumnoso, qui numquam istam pestem viderat, comparabatur.</p><p>Men det hjalp ham ikke å be om å slippe piskingen. Og mens han gang på gang ropte og påberopte seg borgerretten, ble et kors, ja, et kors, sier jeg, gjort klart til den ulykkelige og plagede mannen, som aldri hadde sett noe så grusomt.</p></div>
+<div class="par" data-del="CLXX"><p lang="la">Facinus est vincire civem Romanum, scelus verberare, prope parricidium necare: quid dicam in crucem tollere?</p><p>Å binde en romersk borger er en ugjerning. Å piske ham er en forbrytelse. Å drepe ham er nesten som å drepe sin egen far. Hva skal jeg da si om å korsfeste ham?</p></div>
+<div class="par"><p lang="la">Verbo satis digno tam nefaria res appellari nullo modo potest.</p><p>Det finnes ikke noe ord som er sterkt nok for en så skjendig handling.</p></div>
+<p class="kilde">In Verrem 2.5, utdrag: avsnitt 161, 162 og begynnelsen av 170</p>
+</div>
+</article>
+
+<article class="brev" id="catilina-63">
+<header>
+<h2>Mot Catilina: «O tider, o seder!»</h2>
+<p class="sted">Roma, 7. eller 8. november 63 f.Kr.</p>
+<p class="bakgrunn">Cicero er konsul og har fått vite at Lucius Catilina planlegger et kupp. Da Catilina likevel møter opp i senatet, går Cicero rett på ham. Dette er begynnelsen på den kanskje mest berømte talen fra antikken. Samme natt forlot Catilina Roma.</p>
+</header>
+<div class="tekst">
+<div class="par" data-del="I"><p lang="la">Quo usque tandem abutere, Catilina, patientia nostra?</p><p>Hvor lenge har du egentlig tenkt å misbruke tålmodigheten vår, Catilina?</p></div>
+<div class="par"><p lang="la">Quam diu etiam furor iste tuus nos eludet? Quem ad finem sese effrenata iactabit audacia?</p><p>Hvor lenge skal galskapen din gjøre narr av oss? Når er det slutt på at den tøylesløse frekkheten din får herje?</p></div>
+<div class="par"><p lang="la">Nihilne te nocturnum praesidium Palati, nihil urbis vigiliae, nihil timor populi, nihil concursus bonorum omnium,</p><p>Gjør det ikke inntrykk på deg at Palatinen er bevoktet om natta, at det er vakter i byen, at folket er redd, at alle gode borgere strømmer sammen,</p></div>
+<div class="par"><p lang="la">nihil hic munitissimus habendi senatus locus, nihil horum ora voltusque moverunt?</p><p>at senatet møtes på dette sterkt bevoktede stedet, eller hvordan mennene her ser på deg?</p></div>
+<div class="par"><p lang="la">Patere tua consilia non sentis, constrictam iam horum omnium scientia teneri coniurationem tuam non vides?</p><p>Merker du ikke at planene dine er avslørt? Ser du ikke at sammensvergelsen din er bundet på hender og føtter fordi alle her kjenner til den?</p></div>
+<div class="par"><p lang="la">Quid proxima, quid superiore nocte egeris, ubi fueris, quos convocaveris, quid consili ceperis quem nostrum ignorare arbitraris?</p><p>Hva du gjorde i natt og natta før, hvor du var, hvem du kalte sammen, og hva du bestemte deg for: Hvem av oss tror du ikke vet det?</p></div>
+<div class="par" data-del="II"><p lang="la">O tempora, o mores! Senatus haec intellegit, consul videt; hic tamen vivit.</p><p>O tider, o seder! Senatet forstår dette, og konsulen ser det. Likevel lever denne mannen.</p></div>
+<div class="par"><p lang="la">Vivit? Immo vero etiam in senatum venit, fit publici consili particeps, notat et designat oculis ad caedem unum quemque nostrum.</p><p>Lever? Ja, han kommer til og med i senatet. Han tar del i rådslagningen om staten, og med øynene merker han ut hver enkelt av oss til å bli drept.</p></div>
+<div class="par"><p lang="la">Nos autem fortes viri satis facere rei publicae videmur, si istius furorem ac tela vitamus.</p><p>Og vi modige menn synes vi gjør nok for staten hvis vi holder oss unna raseriet og våpnene hans.</p></div>
+<div class="par"><p lang="la">Ad mortem te, Catilina, duci iussu consulis iam pridem oportebat, in te conferri pestem quam tu in nos omnis iam diu machinaris.</p><p>Du burde for lengst ha vært ført til døden på konsulens ordre, Catilina. Den undergangen du lenge har planlagt for oss alle, burde ha rammet deg.</p></div>
+<div class="par" data-del="III"><p lang="la">An vero vir amplissimus, P. Scipio, pontifex maximus, Ti. Gracchum mediocriter labefactantem statum rei publicae privatus interfecit:</p><p>Den høyt ansette Publius Scipio, øversteprest, drepte Tiberius Gracchus, som bare i mindre grad rystet statens orden. Og Scipio hadde ikke noe embete.</p></div>
+<div class="par"><p lang="la">Catilinam orbem terrae caede atque incendiis vastare cupientem nos consules perferemus?</p><p>Skal da vi konsuler finne oss i Catilina, som vil legge hele verden øde med drap og brann?</p></div>
+<div class="par"><p lang="la">Nam illa nimis antiqua praetereo, quod C. Servilius Ahala Sp. Maelium novis rebus studentem manu sua occidit.</p><p>Jeg går forbi det som er altfor gammelt, som at Gaius Servilius Ahala med egen hånd drepte Spurius Maelius fordi han ville gjøre omveltning.</p></div>
+<div class="par"><p lang="la">Fuit, fuit ista quondam in hac re publica virtus ut viri fortes acrioribus suppliciis civem perniciosum quam acerbissimum hostem coercerent.</p><p>En gang, ja, en gang fantes det slikt mot i denne staten at modige menn straffet en farlig borger strengere enn den verste fiende.</p></div>
+<div class="par"><p lang="la">Habemus senatus consultum in te, Catilina, vehemens et grave, non deest rei publicae consilium neque auctoritas huius ordinis:</p><p>Vi har et senatsvedtak mot deg, Catilina, et skarpt og strengt vedtak. Staten mangler verken råd eller støtte fra denne forsamlingen.</p></div>
+<div class="par"><p lang="la">nos, nos, dico aperte, consules desumus.</p><p>Det er vi, jeg sier det åpent, det er vi konsuler som svikter.</p></div>
+<p class="kilde">In Catilinam 1, utdrag: avsnitt 1 til 3</p>
+</div>
+</article>
+
+<article class="brev" id="archias-62">
+<header>
+<h2>For Archias: hva bøkene gir oss</h2>
+<p class="sted">Roma, 62 f.Kr.</p>
+<p class="bakgrunn">Den greske dikteren Archias er anklaget for ikke å være romersk borger. Cicero forsvarer sin gamle lærer og bruker anledningen til å holde en hyllest til litteraturen. Lesestykket her er blant de mest siterte om gleden ved å lese.</p>
+</header>
+<div class="tekst">
+<div class="par" data-del="XVI"><p lang="la">Ex hoc esse hunc numero quem patres nostri viderunt, divinum hominem, Africanum,</p><p>Til denne gruppen hører Africanus, et guddommelig menneske, som fedrene våre fikk se,</p></div>
+<div class="par"><p lang="la">ex hoc C. Laelium, L. Furium, moderatissimos homines et continentissimos,</p><p>og Gaius Laelius og Lucius Furius, svært måteholdne og beherskede menn,</p></div>
+<div class="par"><p lang="la">ex hoc fortissimum virum et illis temporibus doctissimum, M. Catonem illum senem;</p><p>og en svært modig mann som var den lærdeste i sin tid, den gamle Marcus Cato.</p></div>
+<div class="par"><p lang="la">qui profecto si nihil ad percipiendam colendamque virtutem litteris adiuvarentur, numquam se ad earum studium contulissent.</p><p>De ville aldri ha gitt seg i kast med litteraturen hvis den ikke hadde hjulpet dem til å forstå og dyrke det gode.</p></div>
+<div class="par"><p lang="la">Quod si non hic tantus fructus ostenderetur, et si ex his studiis delectatio sola peteretur, tamen, ut opinor, hanc animi remissionem humanissimam ac liberalissimam iudicaretis.</p><p>Men selv om det ikke var så mye å vinne, og vi bare søkte glede i lesingen, tror jeg at dere likevel ville kalle den den mest menneskelige og verdige måten å hvile sinnet på.</p></div>
+<div class="par"><p lang="la">Nam ceterae neque temporum sunt neque aetatum omnium neque locorum;</p><p>For andre gleder passer ikke til alle tider, alle aldre og alle steder.</p></div>
+<div class="par"><p lang="la">at haec studia adulescentiam acuunt, senectutem oblectant, secundas res ornant, adversis perfugium ac solacium praebent,</p><p>Men lesingen skjerper ungdommen og gleder alderdommen. Den pryder medgangen og gir tilflukt og trøst i motgang.</p></div>
+<div class="par"><p lang="la">delectant domi, non impediunt foris, pernoctant nobiscum, peregrinantur, rusticantur.</p><p>Den gleder oss hjemme og er ikke i veien ute. Den er hos oss om natta, på reiser og på landet.</p></div>
+<p class="kilde">Pro Archia, utdrag: avsnitt 16</p>
+</div>
+</article>
+
 <article class="brev" id="brundisium-58">
 <header>
 <h2>Til Terentia, på vei i eksil</h2>
@@ -131,6 +219,29 @@
 </div>
 </article>
 
+<article class="brev" id="corfinium-49">
+<header>
+<h2>Cæsar til Oppius og Cornelius: en ny måte å seire på</h2>
+<p class="sted">På reise, omkring 5. mars 49 f.Kr.</p>
+<p class="bakgrunn">Cæsar har tatt byen Corfinium og latt fiendene sine gå fri. Her forklarer han hvorfor til to av sine nærmeste medarbeidere. Brevet er bevart fordi Cicero fikk en avskrift og sendte den videre til vennen Atticus.</p>
+</header>
+<div class="tekst">
+<div class="par hilsen"><p lang="la">Caesar Oppio Cornelio salutem.</p><p>Cæsar hilser Oppius og Cornelius.</p></div>
+<div class="par" data-del="I"><p lang="la">Gaudeo me hercule vos significare litteris quam valde probetis ea quae apud Corfinium sunt gesta.</p><p>Det gleder meg virkelig at dere skriver hvor godt dere liker det som ble gjort ved Corfinium.</p></div>
+<div class="par"><p lang="la">Consilio vestro utar libenter et hoc libentius quod mea sponte facere constitueram ut quam lenissimum me praeberem et Pompeium darem operam ut reconciliarem.</p><p>Jeg følger gjerne rådet deres, og desto heller fordi jeg selv alt hadde bestemt meg for å være så mild som mulig og gjøre det jeg kunne for å bli forlikt med Pompeius.</p></div>
+<div class="par"><p lang="la">Temptemus hoc modo si possimus omnium voluntates reciperare et diuturna victoria uti,</p><p>La oss prøve om vi på denne måten kan vinne tilbake alles velvilje og få en seier som varer.</p></div>
+<div class="par"><p lang="la">quoniam reliqui crudelitate odium effugere non potuerunt neque victoriam diutius tenere praeter unum L. Sullam quem imitaturus non sum.</p><p>De andre var grusomme og klarte derfor verken å unngå hat eller å holde lenge på seieren, bortsett fra Lucius Sulla alene, og ham har jeg ikke tenkt å etterligne.</p></div>
+<div class="par"><p lang="la">Haec nova sit ratio vincendi ut misericordia et liberalitate nos muniamus.</p><p>La dette være den nye måten å seire på: at vi verner oss med barmhjertighet og raushet.</p></div>
+<div class="par"><p lang="la">Id quem ad modum fieri possit non nulla mi in mentem veniunt et multa reperiri possunt. De his rebus rogo vos ut cogitationem suscipiatis.</p><p>Jeg har noen tanker om hvordan det kan gjøres, og det går an å finne på mye mer. Jeg ber dere tenke over dette.</p></div>
+<div class="par"><p lang="la">N. Magium Pompei praefectum deprehendi.</p><p>Jeg har tatt Numerius Magius til fange, en av offiserene til Pompeius.</p></div>
+<div class="par" data-del="II"><p lang="la">Scilicet meo instituto usus sum et eum statim missum feci.</p><p>Jeg fulgte selvsagt min egen regel og slapp ham fri med en gang.</p></div>
+<div class="par"><p lang="la">Iam duo praefecti fabrum Pompei in meam potestatem venerunt et a me missi sunt.</p><p>Nå har to av ingeniøroffiserene til Pompeius falt i hendene mine, og begge har jeg sluppet fri.</p></div>
+<div class="par"><p lang="la">Si volent grati esse, debebunt Pompeium hortari ut malit mihi esse amicus quam iis qui et illi et mihi semper fuerunt inimicissimi,</p><p>Vil de vise takknemlighet, bør de oppfordre Pompeius til heller å være venn med meg enn med dem som alltid har vært de verste fiendene både hans og mine.</p></div>
+<div class="par"><p lang="la">quorum artificiis effectum est ut res publica in hunc statum perveniret.</p><p>Det er deres intriger som har brakt staten dit den er nå.</p></div>
+<p class="kilde">Ad Atticum 9.7C, hele brevet</p>
+</div>
+</article>
+
 <article class="brev" id="venusia-47">
 <header>
 <h2>Til Terentia, om et kar til badet</h2>
@@ -144,6 +255,340 @@
 <div class="par"><p lang="la">labrum si in balineo non est, ut sit, item cetera quae sunt ad victum et ad valetudinem necessaria.</p><p>Er det ikke noe kar i badet, så skaff et, og ellers alt som trengs til mat og helse.</p></div>
 <div class="par"><p lang="la">Vale. K. Oct. de Venusino.</p><p>Farvel. 1. oktober, fra området ved Venusia.</p></div>
 <p class="kilde">Ad familiares 14.20, hele brevet</p>
+</div>
+</article>
+
+<article class="brev" id="athen-45">
+<header>
+<h2>Servius trøster Cicero etter at Tullia døde</h2>
+<p class="sted">Athen, midten av mars 45 f.Kr.</p>
+<p class="bakgrunn">Ciceros datter Tullia døde i februar, litt over tretti år gammel. Juristen Servius Sulpicius Rufus styrer Hellas for Cæsar og skriver til vennen sin. Brevet er et av de mest kjente trøstebrevene fra antikken.</p>
+</header>
+<div class="tekst">
+<div class="par hilsen"><p lang="la">Servius Ciceroni s.</p><p>Servius hilser Cicero.</p></div>
+<div class="par" data-del="I"><p lang="la">Postea quam mihi renuntiatum est de obitu Tulliae, filiae tuae, sane quam pro eo ac debui, graviter molesteque tuli communemque eam calamitatem existimavi;</p><p>Da jeg fikk melding om at din datter Tullia var død, tok jeg det svært tungt, slik jeg måtte, og jeg kjente det som en ulykke vi delte.</p></div>
+<div class="par"><p lang="la">qui, si istic adfuissem, neque tibi defuissem coramque meum dolorem tibi declarassem.</p><p>Hadde jeg vært der, ville jeg ikke ha sviktet deg, og jeg ville ha vist deg sorgen min ansikt til ansikt.</p></div>
+<div class="par"><p lang="la">Etsi genus hoc consolationis miserum atque acerbum est, propterea quia, per quos ea confieri debet, propinquos ac familiaris, ii ipsi pari molestia adficiuntur</p><p>Slik trøst er riktignok sår og bitter. De som skal gi den, slektninger og venner, er jo selv rammet av den samme sorgen.</p></div>
+<div class="par"><p lang="la">neque sine lacrimis multis id conari possunt, uti magis ipsi videantur aliorum consolatione indigere quam aliis posse suum officium praestare,</p><p>De kan ikke engang forsøke uten mange tårer, og det ser mer ut som om de selv trenger trøst enn at de kan gi den til andre.</p></div>
+<div class="par"><p lang="la">tamen, quae in praesentia in mentem mihi venerunt, decrevi brevi ad te perscribere, non quo ea te fugere existimem, sed quod forsitan dolore impeditus minus ea perspicias.</p><p>Likevel har jeg bestemt meg for å skrive kort til deg om det jeg tenker på nå. Ikke fordi jeg tror du ikke vet det, men fordi smerten kanskje gjør at du ser det mindre klart.</p></div>
+<div class="par" data-del="II"><p lang="la">Quid est quod tanto opere te commoveat tuus dolor intestinus?</p><p>Hvorfor skal din private sorg ryste deg så voldsomt?</p></div>
+<div class="par"><p lang="la">Cogita, quem ad modum adhuc fortuna nobiscum egerit; ea nobis erepta esse, quae hominibus non minus quam liberi cara esse debent, patriam, honestatem, dignitatem, honores omnis.</p><p>Tenk på hvordan skjebnen har behandlet oss til nå. Den har tatt fra oss det som bør være mennesker like kjært som barna deres: fedrelandet, det gode navnet, verdigheten og alle æresverv.</p></div>
+<div class="par"><p lang="la">Hoc uno incommodo addito quid ad dolorem adiungi potuit?</p><p>Kunne denne ene ulykken i tillegg gjøre smerten større?</p></div>
+<div class="par"><p lang="la">Aut qui non in illis rebus exercitatus animus callere iam debet atque omnia minoris existimare?</p><p>Må ikke et sinn som har vært gjennom alt dette, være herdet nå og ta alt annet lettere?</p></div>
+<div class="par"><p lang="la">An illius vicem, cedo, doles?</p><p>Eller si meg, er det for hennes skyld du sørger?</p></div>
+<div class="par" data-del="III"><p lang="la">Quotiens in eam cogitationem necesse est et tu veneris et nos saepe incidimus, hisce temporibus non pessime cum iis esse actum, quibus sine dolore licitum est mortem cum vita commutare!</p><p>Hvor ofte må ikke du ha tenkt det jeg selv ofte har tenkt: at i disse tider er det ikke gått dårligst med dem som har fått bytte livet med døden uten smerte!</p></div>
+<div class="par"><p lang="la">Quid autem fuit quod illam hoc tempore ad vivendum magno opere invitare posset? Quae res, quae spes, quod animi solacium?</p><p>Og hva var det vel nå som kunne friste henne sterkt til å leve? Hvilke forhold, hvilket håp, hvilken trøst for sinnet?</p></div>
+<div class="par"><p lang="la">Ut cum aliquo adulescente primario coniuncta aetatem gereret?</p><p>Å tilbringe livet i ekteskap med en ung mann av de fremste?</p></div>
+<div class="par"><p lang="la">Licitum est tibi, credo, pro tua dignitate ex hac iuventute generum deligere, cuius fidei liberos tuos te tuto committere putares.</p><p>Du kunne vel, med den stillingen du har, ha valgt deg en svigersønn blant dagens ungdom, en du trygt kunne betro barnet ditt!</p></div>
+<div class="par"><p lang="la">An ut ea liberos ex sese pareret, quos cum florentis videret laetaretur,</p><p>Eller å få egne barn, og glede seg når hun så dem blomstre,</p></div>
+<div class="par"><p lang="la">qui rem a parente traditam per se tenere possent, honores ordinatim petituri essent in re publica, in amicorum negotiis libertate sua usuri?</p><p>barn som kunne ta vare på arven fra foreldrene, søke statens embeter i tur og orden og bruke friheten sin til å hjelpe venner?</p></div>
+<div class="par"><p lang="la">Quid horum fuit quod non priusquam datum est ademptum sit?</p><p>Er det noe av dette som ikke ble tatt fra dem før det var gitt?</p></div>
+<div class="par"><p lang="la">At vero malum est liberos amittere. Malum; nisi hoc peius sit, haec sufferre et perpeti.</p><p>«Men det er da vondt å miste barna sine.» Ja, det er vondt, om det ikke er enda verre å måtte tåle og utholde det vi opplever nå.</p></div>
+<div class="par" data-del="IV"><p lang="la">Quae res mihi non mediocrem consolationem attulit, volo tibi commemorare, si forte eadem res tibi dolorem minuere possit.</p><p>Jeg vil fortelle deg om noe som ga meg stor trøst, i tilfelle det kan lindre smerten din også.</p></div>
+<div class="par"><p lang="la">Ex Asia rediens cum ab Aegina Megaram versus navigarem coepi regiones circumcirca prospicere.</p><p>På vei hjem fra Asia seilte jeg fra Aigina mot Megara og begynte å se på landet rundt meg.</p></div>
+<div class="par"><p lang="la">Post me erat Aegina, ante me Megara, dextra Piraeus, sinistra Corinthus, quae oppida quodam tempore florentissima fuerunt, nunc prostrata et diruta ante oculos iacent.</p><p>Bak meg lå Aigina, foran meg Megara, til høyre Pireus og til venstre Korint. En gang var de byer i full blomst. Nå ligger de knust og i ruiner for øynene på oss.</p></div>
+<div class="par"><p lang="la">Coepi egomet mecum sic cogitare: Hem! Nos homunculi indignamur, si quis nostrum interiit aut occisus est, quorum vita brevior esse debet, cum uno loco tot oppidum cadavera proiecta iacent?</p><p>Da begynte jeg å tenke slik: «Å, vi små mennesker! Vi som bare skal leve så kort, blir opprørt når en av oss dør eller blir drept, mens likene av så mange byer ligger slengt på ett sted?</p></div>
+<div class="par"><p lang="la">Visne tu te, Servi, cohibere et meminisse hominem te esse natum?</p><p>Kan du ikke beherske deg, Servius, og huske at du er født som menneske?»</p></div>
+<div class="par"><p lang="la">Crede mihi cogitatione ea non mediocriter sum confirmatus. Hoc idem, si tibi videtur, fac ante oculos tibi proponas.</p><p>Tro meg, den tanken ga meg mye styrke. Hvis du synes det er riktig, så hold det samme fram for deg selv.</p></div>
+<div class="par"><p lang="la">Modo uno tempore tot viri clarissimi interierunt, de imperio populi Romani tanta deminutio facta est, omnes provinciae conquassatae sunt;</p><p>Nylig døde så mange fremragende menn på én gang, romerfolkets makt ble så svekket, og alle provinsene ble rystet.</p></div>
+<div class="par"><p lang="la">in unius mulierculae animula si iactura facta est, tanto opere commoveris?</p><p>Skal du da bli så knust over tapet av det lille livet til én liten kvinne?</p></div>
+<div class="par"><p lang="la">Quae si hoc tempore non diem suum obisset, paucis post annis tamen ei moriendum fuit, quoniam homo nata fuerat.</p><p>Hadde hun ikke dødd nå, måtte hun likevel ha dødd noen få år senere, for hun var født som menneske.</p></div>
+<div class="par" data-del="V"><p lang="la">Etiam tu ab hisce rebus animum ac cogitationem tuam avoca atque ea potius reminiscere, quae digna tua persona sunt,</p><p>Vend også du tankene bort fra dette, og minn deg heller om det som er verdig en mann som deg:</p></div>
+<div class="par"><p lang="la">illam, quam diu ei opus fuerit, vixisse, una cum re publica fuisse, te, patrem suum, praetorem, consulem, augurem vidisse,</p><p>at hun levde så lenge hun hadde grunn til å leve, at hun var til mens republikken var til, at hun så deg, faren sin, som pretor, konsul og augur,</p></div>
+<div class="par"><p lang="la">adulescentibus primariis nuptam fuisse, omnibus bonis prope perfunctam esse, cum res publica occideret vita excessisse.</p><p>at hun var gift med unge menn av de fremste, at hun fikk nyte nesten alt godt, og at hun forlot livet da republikken gikk under.</p></div>
+<div class="par"><p lang="la">Quid est quod tu aut illa cum fortuna hoc nomine queri possitis?</p><p>Hva kan du eller hun da ha å klage på skjebnen for?</p></div>
+<div class="par"><p lang="la">Denique noli te oblivisci Ciceronem esse et eum, qui aliis consueris praecipere et dare consilium,</p><p>Glem til sist ikke at du er Cicero, han som pleier å veilede andre og gi dem råd.</p></div>
+<div class="par"><p lang="la">neque imitare malos medicos, qui in alienis morbis profitentur tenere se medicinae scientiam, ipsi se curare non possunt,</p><p>Ligne ikke på dårlige leger, som sier de kan faget sitt når andre er syke, men ikke klarer å behandle seg selv.</p></div>
+<div class="par"><p lang="la">sed potius, quae aliis tute praecipere soles, ea tute tibi subiace atque apud animum propone.</p><p>Ta heller de rådene du selv pleier å gi andre, og hold dem fram for deg selv.</p></div>
+<div class="par" data-del="VI"><p lang="la">Nullus dolor est, quem non longinquitas temporis minuat ac molliat.</p><p>Det finnes ingen smerte som ikke blir mindre og mildere med tiden.</p></div>
+<div class="par"><p lang="la">Hoc te exspectare tempus tibi turpe est ac non ei rei sapientia tua te occurrere.</p><p>Det er ikke deg verdig å vente på den tiden i stedet for å møte den med klokskapen din.</p></div>
+<div class="par"><p lang="la">Quod si qui etiam inferis sensus est, qui illius in te amor fuit pietasque in omnis suos, hoc certe illa te facere non vult.</p><p>Og finnes det noen bevissthet hos de døde også, så vil hun sikkert ikke at du skal ha det slik, så glad som hun var i deg og så kjærlig mot alle sine.</p></div>
+<div class="par"><p lang="la">Da hoc illi mortuae, da ceteris amicis ac familiaribus, qui tuo dolore maerent, da patriae, ut, si qua in re opus sit, opera et consilio tuo uti possit.</p><p>Gjør dette for henne som er død, gjør det for vennene og de nære dine, som sørger over smerten din, og gjør det for fedrelandet, så det kan få hjelp og råd av deg hvis det trengs.</p></div>
+<div class="par"><p lang="la">Denique, quoniam in eam fortunam devenimus, ut etiam huic rei nobis serviendum sit, noli committere ut quisquam te putet non tam filiam quam rei publicae tempora et aliorum victoriam lugere.</p><p>Og siden vi nå er kommet dit at vi må ta hensyn til dette også: La ingen få tro at du sørger mindre over datteren din enn over tilstanden i staten og de andres seier.</p></div>
+<div class="par"><p lang="la">Plura me ad te de hac re scribere pudet, ne videar prudentiae tuae diffidere. Qua re, si hoc unum proposuero, finem faciam scribendi:</p><p>Jeg skammer meg over å skrive mer om dette, for det kan se ut som jeg tviler på klokskapen din. Derfor slutter jeg når jeg har sagt denne ene tingen:</p></div>
+<div class="par"><p lang="la">Vidimus aliquotiens secundam pulcherrime te ferre fortunam magnamque ex ea re te laudem apisci;</p><p>Vi har flere ganger sett deg bære medgang på vakreste vis og vinne stor ære av det.</p></div>
+<div class="par"><p lang="la">fac aliquando intellegamus adversam quoque te aeque ferre posse neque id maius, quam debeat, tibi onus videri, ne ex omnibus virtutibus haec una tibi videatur deesse.</p><p>La oss nå også få se at du kan bære motgang like godt, og at byrden ikke virker tyngre for deg enn den bør. Ellers kan det se ut som du av alle dyder mangler akkurat denne.</p></div>
+<div class="par"><p lang="la">Quod ad me attinet, cum te tranquilliorem animo esse cognoro, de iis rebus, quae hic geruntur, quemadmodumque se provincia habeat, certiorem faciam. Vale.</p><p>Når jeg hører at du har fått mer ro i sinnet, skal jeg fortelle deg hva som skjer her og hvordan det står til i provinsen. Farvel.</p></div>
+<p class="kilde">Ad familiares 4.5, hele brevet</p>
+</div>
+</article>
+
+<article class="brev" id="ficulea-45">
+<header>
+<h2>Cicero svarer Servius: sorgen over Tullia</h2>
+<p class="sted">Atticus’ landsted ved Ficulea, midten av april 45 f.Kr.</p>
+<p class="bakgrunn">Cicero takker for trøstebrevet, men forklarer hvorfor sorgen likevel er så tung. Tidligere kunne han finne hvile hos datteren når politikken gikk ham imot. Nå har han mistet begge deler. Mannen med all makt mot slutten av brevet er Cæsar.</p>
+</header>
+<div class="tekst">
+<div class="par hilsen"><p lang="la">M. Cicero s. d. Ser. Sulpicio.</p><p>Marcus Cicero hilser Servius Sulpicius.</p></div>
+<div class="par" data-del="I"><p lang="la">Ego vero, Servi, vellem, ut scribis, in meo gravissimo casu adfuisses;</p><p>Ja, Servius, jeg skulle ønske at du hadde vært hos meg i denne tunge ulykken, slik du skriver.</p></div>
+<div class="par"><p lang="la">quantum enim praesens me adiuvare potueris et consolando et prope aeque dolendo, facile ex eo intellego, quod litteris lectis aliquantum adquievi.</p><p>Hvor mye du kunne ha hjulpet meg ved å være her, både med å trøste og med å sørge nesten like mye som jeg, forstår jeg lett av at jeg fikk litt ro da jeg hadde lest brevet ditt.</p></div>
+<div class="par"><p lang="la">Nam et ea scripsisti, quae levare luctum possent, et in me consolando non mediocrem ipse animi dolorem adhibuisti.</p><p>For du skrev det som kan lindre sorg, og mens du trøstet meg, viste du at du selv var dypt bedrøvet.</p></div>
+<div class="par"><p lang="la">Servius tamen tuus omnibus officiis, quae illi tempori tribui potuerunt, declaravit et quanti ipse me faceret et quam suum talem erga me animum tibi gratum putaret fore.</p><p>Sønnen din, Servius, har likevel med all den omtanken en slik stund gir rom for, vist hvor mye han setter pris på meg, og hvor glad han trodde du ville bli for at han følte det slik.</p></div>
+<div class="par"><p lang="la">Cuius officia iucundiora scilicet saepe mihi fuerunt, numquam tamen gratiora.</p><p>Omsorgen hans har naturligvis ofte vært til større glede for meg, men aldri har jeg vært mer takknemlig for den.</p></div>
+<div class="par"><p lang="la">Me autem non oratio tua solum et societas paene aegritudinis, sed etiam auctoritas consolatur;</p><p>Det som trøster meg, er ikke bare ordene dine og at du nesten deler sorgen min, men også tyngden i det du sier.</p></div>
+<div class="par"><p lang="la">turpe enim esse existimo me non ita ferre casum meum, ut tu tali sapientia praeditus ferendum putas.</p><p>For jeg synes det er skammelig om jeg ikke bærer ulykken slik en så klok mann som du mener den bør bæres.</p></div>
+<div class="par"><p lang="la">Sed opprimor interdum et vix resisto dolori, quod ea me solacia deficiunt, quae ceteris, quorum mihi exempla propono, simili in fortuna non defuerunt.</p><p>Men av og til blir jeg overveldet og klarer knapt å stå imot smerten. Jeg mangler nemlig den trøsten som andre hadde da de ble rammet av det samme, de jeg prøver å ha som forbilder.</p></div>
+<div class="par"><p lang="la">Nam et Q. Maximus, qui filium consularem clarum virum et magnis rebus gestis, amisit, et L. Paullus, qui duo septem diebus, et vester Galus et M. Cato, qui summo ingenio, summa virtute filium perdidit,</p><p>Quintus Maximus mistet en sønn som hadde vært konsul, en berømt mann med store bragder bak seg. Lucius Paullus mistet to på sju dager. Deres egen Galus mistet en sønn, og Marcus Cato en med de ypperste evner og den ypperste karakter.</p></div>
+<div class="par"><p lang="la">iis temporibus fuerunt, ut eorum luctum ipsorum dignitas consolaretur ea, quam ex re publica consequebantur;</p><p>Men de levde i en tid da den anseelsen de vant i statens tjeneste, kunne trøste dem i sorgen.</p></div>
+<div class="par" data-del="II"><p lang="la">mihi autem amissis ornamentis iis, quae ipse commemoras, quaeque eram maximis laboribus adeptus, unum manebat illud solacium, quod ereptum est.</p><p>Jeg hadde derimot mistet all den æren du selv nevner, og som jeg hadde vunnet med så stort strev. Én trøst hadde jeg igjen, og den er tatt fra meg.</p></div>
+<div class="par"><p lang="la">Non amicorum negotiis, non rei publicae procuratione impediebantur cogitationes meae, nihil in foro agere libebat, aspicere curiam non poteram,</p><p>Verken vennenes saker eller arbeid for staten holdt tankene mine borte. Jeg hadde ikke lyst til å gjøre noe på Forum, og jeg orket ikke å se senatsbygningen.</p></div>
+<div class="par"><p lang="la">existimabam, id quod erat, omnis me et industriae meae fructus et fortunae perdidisse.</p><p>Jeg mente, og det var sant, at jeg hadde mistet alt jeg hadde høstet av både arbeid og lykke.</p></div>
+<div class="par"><p lang="la">Sed, cum cogitarem haec mihi tecum et cum quibusdam esse communia, et cum frangerem iam ipse me cogeremque illa ferre toleranter,</p><p>Men når jeg tenkte på at jeg delte dette med deg og noen andre, og når jeg tok meg sammen og tvang meg til å bære det med tålmodighet,</p></div>
+<div class="par"><p lang="la">habebam quo confugerem, ubi conquiescerem, cuius in sermone et suavitate omnis curas doloresque deponerem.</p><p>hadde jeg et sted å flykte til, et sted å hvile, et menneske som med samtale og vennlighet fikk meg til å legge fra meg alle bekymringer og sorger.</p></div>
+<div class="par"><p lang="la">Nunc autem hoc tam gravi vulnere etiam illa, quae consanuisse videbantur, recrudescunt.</p><p>Nå har dette tunge såret fått selv de gamle, som så ut til å være leget, til å åpne seg igjen.</p></div>
+<div class="par"><p lang="la">Non enim, ut tum me a re publica maestum domus excipiebat, quae levaret, sic nunc domo maerens ad rem publicam confugere possum, ut in eius bonis adquiescam.</p><p>Den gang tok hjemmet imot meg og lindret når jeg kom nedtrykt fra politikken. Nå kan jeg ikke flykte fra sorgen hjemme til politikken og finne ro i at det går godt der.</p></div>
+<div class="par"><p lang="la">Itaque et domo absum et foro, quod nec eum dolorem quem de re publica capio, domus iam consolari potest nec domesticum res publica.</p><p>Derfor holder jeg meg borte både fra hjemmet og fra Forum. Hjemmet kan ikke lenger trøste meg i sorgen over staten, og staten kan ikke trøste meg i sorgen hjemme.</p></div>
+<div class="par" data-del="III"><p lang="la">Quo magis te exspecto teque videre quam primum cupio; maius mihi solacium adferre ratio nulla potest quam coniunctio consuetudinis sermonumque nostrorum;</p><p>Desto mer venter jeg på deg og ønsker å se deg så snart som mulig. Ingenting kan gi meg større trøst enn at vi er sammen og snakker med hverandre.</p></div>
+<div class="par"><p lang="la">quamquam sperabam tuum adventum (sic enim audiebam) appropinquare.</p><p>Jeg håper likevel at du snart kommer, for det har jeg hørt.</p></div>
+<div class="par"><p lang="la">Ego autem cum multis de causis te exopto quam primum videre, tum etiam ut ante commentemur inter nos, qua ratione nobis traducendum sit hoc tempus,</p><p>Det er mange grunner til at jeg så gjerne vil se deg snart. En av dem er at vi på forhånd bør drøfte hvordan vi skal komme gjennom denne tiden.</p></div>
+<div class="par"><p lang="la">quod est totum ad unius voluntatem accommodandum et prudentis et liberalis et, ut perspexisse videor, nec a me alieni et tibi amicissimi.</p><p>Alt må nå tilpasses viljen til én mann. Han er klok og raus, og så vidt jeg kan se, er han ikke uvennlig innstilt til meg og en svært god venn av deg.</p></div>
+<div class="par"><p lang="la">Quod cum ita sit, magnae tamen est deliberationis, quae ratio sit ineunda nobis non agendi aliquid, sed illius concessu et beneficio quiescendi. Vale.</p><p>Likevel må vi tenke nøye gjennom hvordan vi skal gå fram, ikke for å utrette noe, men for å få leve i ro med hans tillatelse og velvilje. Farvel.</p></div>
+<p class="kilde">Ad familiares 4.6, hele brevet</p>
+</div>
+</article>
+
+<article class="brev" id="puteoli-45">
+<header>
+<h2>Til Atticus: Cæsar kommer på middag</h2>
+<p class="sted">Nær Puteoli, 19. desember 45 f.Kr.</p>
+<p class="bakgrunn">Det er midt i saturnaliefesten, og diktatoren Cæsar kommer på besøk til Ciceros landsted med et følge på to tusen mann. Tre måneder senere er Cæsar drept. Cicero strør greske ord inn i latinen, slik han ofte gjør til Atticus.</p>
+</header>
+<div class="tekst">
+<div class="par hilsen"><p lang="la">Cicero Attico salutem.</p><p>Cicero hilser Atticus.</p></div>
+<div class="par" data-del="I"><p lang="la">O hospitem mihi tam gravem ἀμεταμέλητον! Fuit enim periucunde.</p><p>For en krevende gjest, og likevel angrer jeg ikke! Det var nemlig svært hyggelig.</p></div>
+<div class="par"><p lang="la">Sed cum secundis Saturnalibus ad Philippum vesperi venisset, villa ita completa a militibus est ut vix triclinium ubi cenaturus ipse Caesar esset vacaret; quippe hominum CIↃ CIↃ.</p><p>Men da han kom til Philippus om kvelden den andre dagen av saturnaliene, ble huset så fullt av soldater at det knapt var en ledig spisestue der Cæsar selv kunne spise. Det var to tusen mann!</p></div>
+<div class="par"><p lang="la">Sane sum commotus quid futurum esset postridie; ac mihi Barba Cassius subvenit, custodes dedit. Castra in agro, villa defensa est.</p><p>Jeg ble virkelig urolig for hvordan det skulle gå dagen etter. Men Cassius Barba kom meg til hjelp og ga meg vakter. Det ble slått leir på jordet, og huset ble skjermet.</p></div>
+<div class="par"><p lang="la">Ille tertiis Saturnalibus apud Philippum ad h. VII nec quemquam admisit; rationes, opinor, cum Balbo. Inde ambulavit in litore.</p><p>Den tredje dagen av saturnaliene var han hos Philippus til rundt klokken ett og slapp ikke inn noen. Han gikk vel gjennom regnskaper med Balbus. Så gikk han en tur på stranda.</p></div>
+<div class="par"><p lang="la">Post h. VIII in balneum. Tum audivit de Mamurra, vultum non mutavit.</p><p>Etter klokken to gikk han i badet. Der fikk han høre om Mamurra, og han fortrakk ikke en mine.</p></div>
+<div class="par"><p lang="la">Unctus est, accubuit. ἐμετικὴν agebat. Itaque et edit et bibit ἀδεῶς et iucunde,</p><p>Han ble smurt inn med olje og la seg til bords. Han brukte brekkmiddel, og derfor spiste og drakk han uten bekymring og med glede.</p></div>
+<div class="par"><p lang="la">opipare sane et apparate nec id solum sed bene cocto et condito sermone bono et, si quaeris, libenter.</p><p>Det var et overdådig og fint måltid, og ikke bare det, men «godt kokt og krydret, med gode samtaler og, om du spør, med god vilje».</p></div>
+<div class="par" data-del="II"><p lang="la">Praeterea tribus tricliniis accepti οἱ περὶ αὐτὸν valde copiose. Libertis minus lautis servisque nihil defuit. Nam lautiores eleganter accepi.</p><p>Dessuten fikk følget hans rikelig servering i tre spisestuer. De enklere frigitte og slavene manglet ingenting, og de finere tok jeg imot med stil.</p></div>
+<div class="par"><p lang="la">Quid multa? Homines visi sumus.</p><p>Kort sagt: Jeg viste at jeg kan å leve.</p></div>
+<div class="par"><p lang="la">Hospes tamen non is quoi diceres, Amabo te, eodem ad me cum revertere. Semel satis est.</p><p>Men han er ikke en gjest du sier til: «Vær så snill, kom innom igjen når du er på vei tilbake.» Én gang er nok.</p></div>
+<div class="par"><p lang="la">σπουδαῖον οὐδὲν in sermone, φιλόλογα multa. Quid quaeris? Delectatus est et libenter fuit.</p><p>Vi snakket ikke om noe alvorlig, men mye om litteratur. Hva mer? Han hadde det fint og likte seg.</p></div>
+<div class="par"><p lang="la">Puteolis se aiebat unum diem fore, alterum ad Baias.</p><p>Han sa at han skulle være én dag i Puteoli og en ved Baiae.</p></div>
+<div class="par"><p lang="la">Habes hospitium sive ἐπισταθμείαν odiosam mihi, dixi, non molestam. Ego paulisper hic, deinde in Tusculanum.</p><p>Der har du besøket, eller innkvarteringen skulle jeg kanskje si. Jeg gruet meg til den, men som sagt var den ikke plagsom. Jeg blir her litt til og drar så til Tusculum.</p></div>
+<div class="par"><p lang="la">Dolabellae villam cum praeteriret, omnis armatorum copia dextra sinistra ad equum nec usquam alibi. Hoc ex Nicia.</p><p>Da han red forbi landstedet til Dolabella, stilte hele vaktstyrken seg opp til høyre og venstre for hesten hans, og det gjorde de ingen andre steder. Dette har jeg fra Nicias.</p></div>
+<p class="kilde">Ad Atticum 13.52, hele brevet</p>
+</div>
+</article>
+
+<article class="brev" id="idus-44">
+<header>
+<h2>Til Basilus: gratulerer</h2>
+<p class="sted">Roma, trolig 15. mars 44 f.Kr.</p>
+<p class="bakgrunn">Lucius Minucius Basilus var en av dem som drepte Cæsar. Mange mener at Cicero skrev disse linjene samme dag, da han hørte om drapet. Brevet sier det ikke rett ut, og dateringen er usikker.</p>
+</header>
+<div class="tekst">
+<div class="par hilsen"><p lang="la">Cicero Basilo sal.</p><p>Cicero hilser Basilus.</p></div>
+<div class="par"><p lang="la">Tibi gratulor, mihi gaudeo;</p><p>Jeg gratulerer deg, og jeg gleder meg selv.</p></div>
+<div class="par"><p lang="la">te amo, tua tueor;</p><p>Jeg er glad i deg, og jeg passer på det som er ditt.</p></div>
+<div class="par"><p lang="la">a te amari et quid agas quidque agatur certior fieri volo.</p><p>Jeg vil at du skal være glad i meg, og jeg vil få vite hva du gjør, og hva som skjer.</p></div>
+<p class="kilde">Ad familiares 6.15, hele brevet</p>
+</div>
+</article>
+
+<article class="brev" id="filippisk-44">
+<header>
+<h2>Mot Antonius: «Jeg skal ikke frykte dine sverd»</h2>
+<p class="sted">Skrevet høsten 44 f.Kr., aldri framført</p>
+<p class="bakgrunn">Et halvt år etter drapet på Cæsar er Marcus Antonius den mektigste mannen i Roma. Cicero skriver et voldsomt angrep på ham, formet som en tale i senatet. Året etter fikk Antonius ham drept.</p>
+</header>
+<div class="tekst">
+<div class="par" data-del="CXVIII"><p lang="la">Certatim posthac, mihi crede, ad hoc opus curretur neque occasionis tarditas exspectabitur.</p><p>Tro meg, heretter vil folk løpe om kapp for å gjøre denne gjerningen, og ingen vil vente på en sen anledning.</p></div>
+<div class="par"><p lang="la">Respice, quaeso, aliquando rem publicam, M. Antoni, quibus ortus sis, non quibuscum vivas considera: mecum, ut voles, redi cum re publica in gratiam.</p><p>Jeg ber deg, Marcus Antonius, tenk en gang på staten. Tenk på hvem du stammer fra, ikke på hvem du lever sammen med. Forhold deg til meg som du vil, men bli forsonet med staten.</p></div>
+<div class="par"><p lang="la">Sed de te tu videris; ego de me ipse profitebor.</p><p>Men det får bli din sak. Selv skal jeg si hvor jeg står.</p></div>
+<div class="par"><p lang="la">Defendi rem publicam adulescens, non deseram senex: contempsi Catilinae gladios, non pertimescam tuos.</p><p>Jeg forsvarte republikken da jeg var ung, og jeg skal ikke svikte den som gammel. Jeg foraktet Catilinas sverd, og jeg skal ikke frykte dine.</p></div>
+<div class="par" data-del="CXIX"><p lang="la">Quin etiam corpus libenter obtulerim, si repraesentari morte mea libertas civitatis potest, ut aliquando dolor populi Romani pariat quod iam diu parturit.</p><p>Ja, jeg ville gjerne ofre kroppen min om min død straks kunne gi borgerne friheten, så romerfolkets smerte endelig kan føde det den så lenge har båret på.</p></div>
+<div class="par"><p lang="la">Etenim si abhinc annos prope viginti hoc ipso in templo negavi posse mortem immaturam esse consulari, quanto verius nunc negabo seni?</p><p>For nesten tjue år siden sa jeg i dette samme tempelet at døden ikke kan komme for tidlig til en som har vært konsul. Hvor mye sannere er det ikke nå, når jeg er en gammel mann?</p></div>
+<div class="par"><p lang="la">Mihi vero, patres conscripti, iam etiam optanda mors est, perfuncto rebus eis quas adeptus sum quasque gessi.</p><p>For meg, senatorer, er døden nå til og med ønskelig, etter alt jeg har oppnådd og utrettet.</p></div>
+<div class="par"><p lang="la">Duo modo haec opto, unum ut moriens populum Romanum liberum relinquam – hoc mihi maius ab dis immortalibus dari nihil potest –</p><p>Jeg ønsker meg bare to ting. Det ene er at romerfolket er fritt når jeg dør. Noe større kan de udødelige gudene ikke gi meg.</p></div>
+<div class="par"><p lang="la">alterum ut ita cuique eveniat ut de re publica quisque mereatur.</p><p>Det andre er at det må gå hver og en slik han har gjort seg fortjent til overfor staten.</p></div>
+<p class="kilde">Philippica 2, utdrag: avslutningen (avsnitt 118 og 119)</p>
+</div>
+</article>
+
+<article class="brev" id="seneca-1">
+<header>
+<h2>Seneca til Lucilius: ta vare på tiden</h2>
+<p class="sted">Omkring 63 e.Kr.</p>
+<p class="bakgrunn">Filosofen Seneca var lærer og rådgiver for keiser Nero, men har nå trukket seg tilbake. Til vennen Lucilius skriver han en lang rekke brev om hvordan man bør leve. Dette er det første.</p>
+</header>
+<div class="tekst">
+<div class="par hilsen"><p lang="la">Seneca Lucilio suo salutem.</p><p>Seneca hilser sin Lucilius.</p></div>
+<div class="par" data-del="I"><p lang="la">Ita fac, mi Lucili; vindica te tibi, et tempus, quod adhuc aut auferebatur aut subripiebatur aut excidebat, collige et serva.</p><p>Gjør det, kjære Lucilius: Ta deg selv tilbake. Samle og ta vare på tiden, som til nå er blitt revet fra deg, stjålet eller bare er glidd bort.</p></div>
+<div class="par"><p lang="la">Persuade tibi hoc sic esse, ut scribo: quaedam tempora eripiuntur nobis, quaedam subducuntur, quaedam effluunt.</p><p>Tro meg, det er slik jeg skriver: Noen stunder blir revet fra oss, noen blir lurt fra oss, og noen renner bort.</p></div>
+<div class="par"><p lang="la">Turpissima tamen est iactura, quae per neglegentiam fit.</p><p>Men det skammeligste tapet er det som skyldes likegyldighet.</p></div>
+<div class="par"><p lang="la">Et si volueris attendere, maxima pars vitae elabitur male agentibus, magna nihil agentibus, tota vita aliud agentibus.</p><p>Og ser du nøye etter, går størstedelen av livet med til å gjøre det dårlig, en stor del til å gjøre ingenting og hele livet til å gjøre noe annet enn det vi burde.</p></div>
+<div class="par" data-del="II"><p lang="la">Quem mihi dabis, qui aliquod pretium tempori ponat, qui diem aestimet, qui intellegat se cotidie mori?</p><p>Kan du vise meg noen som setter pris på tiden, som vet hva en dag er verdt, og som forstår at han dør hver dag?</p></div>
+<div class="par"><p lang="la">In hoc enim fallimur, quod mortem prospicimus; magna pars eius iam praeterit. Quicquid aetatis retro est, mors tenet.</p><p>Vi tar nemlig feil når vi ser døden foran oss. En stor del av den er alt forbi. All den tiden som ligger bak oss, eier døden.</p></div>
+<div class="par"><p lang="la">Fac ergo, mi Lucili, quod facere te scribis, omnes horas conplectere. Sic fiet, ut minus ex crastino pendeas, si hodierno manum inieceris.</p><p>Gjør derfor som du skriver at du gjør, kjære Lucilius: Grip hver time. Legger du hånden på dagen i dag, blir du mindre avhengig av morgendagen.</p></div>
+<div class="par"><p lang="la">Dum differtur, vita transcurrit.</p><p>Mens vi utsetter det, løper livet forbi.</p></div>
+<div class="par" data-del="III"><p lang="la">Omnia, Lucili, aliena sunt, tempus tantum nostrum est.</p><p>Alt annet, Lucilius, tilhører andre. Bare tiden er vår.</p></div>
+<div class="par"><p lang="la">In huius rei unius fugacis ac lubricae possessionem natura nos misit, ex qua expellit quicumque vult.</p><p>Denne ene flyktige og glatte tingen har naturen gjort oss til eiere av, og hvem som helst kan jage oss bort fra den.</p></div>
+<div class="par"><p lang="la">Et tanta stultitia mortalium est, ut quae minima et vilissima sunt, certe reparabilia, imputari sibi, cum impetravere, patiantur;</p><p>Og så dumme er menneskene at når de har fått det minste og billigste, ting som i hvert fall kan erstattes, godtar de å stå i gjeld for det.</p></div>
+<div class="par"><p lang="la">nemo se iudicet quicquam debere, qui tempus accepit, cum interim hoc unum est, quod ne gratus quidem potest reddere.</p><p>Men ingen som har fått tid, mener at han skylder noe. Og tiden er jo det eneste som selv en takknemlig mann ikke kan gi tilbake.</p></div>
+<div class="par" data-del="IV"><p lang="la">Interrogabis fortasse, quid ego faciam, qui tibi ista praecipio.</p><p>Du spør kanskje hva jeg selv gjør, som gir deg slike råd.</p></div>
+<div class="par"><p lang="la">Fatebor ingenue: quod apud luxuriosum sed diligentem evenit, ratio mihi constat inpensae.</p><p>Jeg skal være ærlig: Jeg er som en mann som bruker mye, men er nøye. Regnskapet mitt stemmer.</p></div>
+<div class="par"><p lang="la">Non possum me dicere nihil perdere, sed quid perdam et quare et quemadmodum, dicam;</p><p>Jeg kan ikke påstå at jeg ikke sløser bort noe, men jeg kan si hva jeg sløser bort, hvorfor og hvordan.</p></div>
+<div class="par"><p lang="la">causas paupertatis meae reddam, sed evenit mihi, quod plerisque non suo vitio ad inopiam redactis: omnes ignoscunt, nemo succurrit.</p><p>Jeg kan gjøre rede for hvorfor jeg er fattig. Men det går med meg som med de fleste som er blitt fattige uten egen skyld: Alle unnskylder dem, og ingen hjelper.</p></div>
+<div class="par" data-del="V"><p lang="la">Quid ergo est? Non puto pauperem, cui quantulumcumque superest, sat est.</p><p>Hva så? Jeg regner ikke den som fattig som synes det lille han har igjen, er nok.</p></div>
+<div class="par"><p lang="la">Tu tamen malo serves tua, et bono tempore incipies.</p><p>Men jeg vil heller at du tar vare på det du har, og du begynner i god tid.</p></div>
+<div class="par"><p lang="la">Nam ut visum est maioribus nostris, sera parsimonia in fundo est. Non enim tantum minimum in imo, sed pessimum remanet. Vale.</p><p>For som forfedrene våre mente: Det er for sent å spare når du ser bunnen. Det som er igjen der nede, er ikke bare minst, men også dårligst. Farvel.</p></div>
+<p class="kilde">Epistulae morales 1, hele brevet</p>
+</div>
+</article>
+
+<article class="brev" id="seneca-47">
+<header>
+<h2>Seneca til Lucilius: slaver er mennesker</h2>
+<p class="sted">Omkring 64 e.Kr.</p>
+<p class="bakgrunn">Seneca var selv svært rik og eide slaver, og han krever ikke at slaveriet skal avskaffes. Men han angriper måten slavene blir behandlet på. Brevet er langt, så her er et utdrag.</p>
+</header>
+<div class="tekst">
+<div class="par hilsen"><p lang="la">Seneca Lucilio suo salutem.</p><p>Seneca hilser sin Lucilius.</p></div>
+<div class="par" data-del="I"><p lang="la">Libenter ex is, qui a te veniunt, cognovi familiariter te cum servis tuis vivere. Hoc prudentiam tuam, hoc eruditionem decet.</p><p>Det var en glede å høre fra folk som kommer fra deg, at du lever på vennskapelig fot med slavene dine. Det passer for en så klok og dannet mann.</p></div>
+<div class="par"><p lang="la">Servi sunt. Immo homines. Servi sunt. Immo contubernales.</p><p>«De er slaver.» Nei, mennesker. «De er slaver.» Nei, husfeller.</p></div>
+<div class="par"><p lang="la">Servi sunt. Immo humiles amici. Servi sunt. Immo conservi, si cogitaveris tantundem in utrosque licere fortunae.</p><p>«De er slaver.» Nei, venner av lav stand. «De er slaver.» Nei, medslaver, hvis du tenker på at skjebnen har like stor makt over dere begge.</p></div>
+<div class="par" data-del="II"><p lang="la">Itaque rideo istos, qui turpe existimant cum servo suo cenare.</p><p>Derfor ler jeg av dem som synes det er en skam å spise sammen med slaven sin.</p></div>
+<div class="par"><p lang="la">Quare, nisi quia superbissima consuetudo cenanti domino stantium servorum turbam circumdedit?</p><p>Hvorfor er det det, annet enn at en hovmodig skikk har omgitt herren med en flokk stående slaver mens han spiser?</p></div>
+<div class="par"><p lang="la">Est ille plus quam capit, et ingenti aviditate onerat distentum ventrem ac desuetum iam ventris officio, ut maiore opera omnia egerat quam ingessit;</p><p>Han spiser mer enn han har plass til. Grådig fyller han en utspilt mage som har glemt hva en mage er til, så det koster ham mer strev å bli kvitt maten enn å få den i seg.</p></div>
+<div class="par" data-del="X"><p lang="la">Vis tu cogitare istum, quem servum tuum vocas, ex isdem seminibus ortum eodem frui caelo, aeque spirare, aeque vivere, aeque mori!</p><p>Husk på at han du kaller slaven din, er kommet av samme slags frø, nyter den samme himmelen og puster, lever og dør akkurat som du!</p></div>
+<div class="par"><p lang="la">Tam tu illum videre ingenuum potes quam ille te servum.</p><p>Du kan få se ham som fri mann, like lett som han kan få se deg som slave.</p></div>
+<div class="par"><p lang="la">Mariana clade multos splendidissime natos, senatorium per militiam auspicantes gradum, fortuna depressit, alium ex illis pastorem, alium custodem casae fecit;</p><p>Da Marius slo til, styrtet skjebnen mange av den fineste ætt, menn som var på vei mot senatet gjennom krigstjenesten. En av dem gjorde den til gjeter, en annen til vokter av en hytte.</p></div>
+<div class="par"><p lang="la">contemne nunc eius fortunae hominem, in quam transire, dum contemnis, potes.</p><p>Forakt nå, om du tør, et menneske i en stilling du selv kan havne i mens du forakter ham.</p></div>
+<div class="par" data-del="XI"><p lang="la">Nolo in ingentem me locum inmittere et de usu servorum disputare, in quos superbissimi, crudelissimi, contumeliosissimi sumus.</p><p>Jeg vil ikke gi meg i kast med det store spørsmålet om hvordan vi bruker slavene. Mot dem er vi så hovmodige, så grusomme og så krenkende som det går an å være.</p></div>
+<div class="par"><p lang="la">Haec tamen praecepti mei summa est: sic cum inferiore vivas, quemadmodum tecum superiorem velis vivere.</p><p>Men dette er kjernen i rådet mitt: Lev med den som står under deg, slik du vil at den som står over deg, skal leve med deg.</p></div>
+<div class="par"><p lang="la">Quotiens in mentem venerit, quantum tibi in servum liceat, veniat in mentem tantundem in te domino tuo licere.</p><p>Hver gang du tenker på hvor mye du har lov til å gjøre mot slaven din, så tenk på at din herre har lov til å gjøre like mye mot deg.</p></div>
+<div class="par" data-del="XII"><p lang="la">At ego, inquis, nullum habeo dominum. Bona aetas est; forsitan habebis.</p><p>«Men jeg har ingen herre», sier du. Du er ennå ung, og kanskje får du en.</p></div>
+<div class="par"><p lang="la">Nescis, qua aetate Hecuba servire coeperit, qua Croesus, qua Darei mater, qua Platon, qua Diogenes?</p><p>Vet du ikke hvor gamle Hekabe, Krøsus, moren til Dareios, Platon og Diogenes var da de ble slaver?</p></div>
+<div class="par" data-del="XIII"><p lang="la">Vive cum servo clementer, comiter quoque, et in sermonem illum admitte et in consilium et in convictum.</p><p>Vær mild mot slaven din, ja, vennlig også. La ham være med i samtalen, i rådslagningen og ved bordet.</p></div>
+<div class="par"><p lang="la">Hoc loco adclamabit mihi tota manus delicatorum: Nihil hac re humilius, nihil turpius.</p><p>Her vil hele flokken av fintfølende rope mot meg: «Ingenting er mer nedverdigende, ingenting er mer skammelig!»</p></div>
+<div class="par"><p lang="la">Hos ego eosdem deprehendam alienorum servorum osculantes manum.</p><p>De samme folkene skal jeg ta på fersk gjerning mens de kysser hånden til andres slaver.</p></div>
+<div class="par" data-del="XVII"><p lang="la">Servus est. Sed fortasse liber animo. Servus est. Hoc illi nocebit?</p><p>«Han er slave.» Men kanskje fri i sinnet. «Han er slave.» Skal det skade ham?</p></div>
+<div class="par"><p lang="la">Ostende, quis non sit; alius libidini servit, alius avaritiae, alius ambitioni, omnes timori.</p><p>Vis meg en som ikke er det. Én er slave av begjæret, en annen av grådigheten, en tredje av ærgjerrigheten, og alle av frykten.</p></div>
+<div class="par"><p lang="la">Dabo consularem aniculae servientem, dabo ancillulae divitem, ostendam nobilissimos iuvenes mancipia pantomimorum!</p><p>Jeg kan nevne en tidligere konsul som er slave av en gammel kone, og en rik mann som er slave av en liten tjenestejente. Jeg kan vise deg unge menn av fineste ætt som er slaver av pantomimedansere!</p></div>
+<div class="par"><p lang="la">Nulla servitus turpior est quam voluntaria.</p><p>Ingen slavetilstand er mer skammelig enn den frivillige.</p></div>
+<div class="par"><p lang="la">Quare non est quod fastidiosi isti te deterreant, quo minus servis tuis hilarem te praestes et non superbe superiorem; colant potius te quam timeant.</p><p>La derfor ikke disse kresne folkene skremme deg fra å være blid mot slavene dine, uten å heve deg hovmodig over dem. La dem heller ha respekt for deg enn frykt.</p></div>
+<p class="kilde">Epistulae morales 47, utdrag: avsnitt 1, 2, 10 til 13 og 17</p>
+</div>
+</article>
+
+<article class="brev" id="plinius-616">
+<header>
+<h2>Plinius til Tacitus: onkelen som døde under Vesuv</h2>
+<p class="sted">Omkring 107 e.Kr., om hendelser i år 79</p>
+<p class="bakgrunn">Historikeren Tacitus har bedt om å få vite hvordan Plinius den eldre døde. Han var admiral, naturforsker og onkel til brevskriveren. Dette og neste brev er de eneste bevarte øyenvitneskildringene av utbruddet. Datoen i teksten, 24. august, er omdiskutert, og mange forskere tror nå at utbruddet kom i oktober.</p>
+</header>
+<div class="tekst">
+<div class="par hilsen"><p lang="la">C. Plinius Tacito suo s.</p><p>Gaius Plinius hilser sin Tacitus.</p></div>
+<div class="par" data-del="I"><p lang="la">Petis ut tibi avunculi mei exitum scribam, quo verius tradere posteris possis.</p><p>Du ber meg skrive om hvordan min onkel døde, så du kan gi ettertiden en riktigere framstilling.</p></div>
+<div class="par"><p lang="la">Gratias ago; nam video morti eius si celebretur a te immortalem gloriam esse propositam.</p><p>Det takker jeg for. Jeg ser at døden hans vil få udødelig berømmelse hvis du skildrer den.</p></div>
+<div class="par" data-del="II"><p lang="la">Quamvis enim pulcherrimarum clade terrarum, ut populi ut urbes memorabili casu, quasi semper victurus occiderit,</p><p>Han omkom da de vakreste landområder ble ødelagt, i en katastrofe som folk og byer vil huskes for, og slik vil han på sett og vis alltid leve videre.</p></div>
+<div class="par"><p lang="la">quamvis ipse plurima opera et mansura condiderit, multum tamen perpetuitati eius scriptorum tuorum aeternitas addet.</p><p>Han skrev også selv svært mange verker som vil bli stående. Likevel vil dine skrifter, som er evige, gi ham mye lengre liv.</p></div>
+<div class="par" data-del="III"><p lang="la">Equidem beatos puto, quibus deorum munere datum est aut facere scribenda aut scribere legenda, beatissimos vero quibus utrumque.</p><p>Jeg regner dem som lykkelige som av gudene har fått evnen til enten å gjøre noe som er verdt å skrive om, eller å skrive noe som er verdt å lese. Aller lykkeligst er de som har fått begge deler.</p></div>
+<div class="par"><p lang="la">Horum in numero avunculus meus et suis libris et tuis erit. Quo libentius suscipio, deposco etiam quod iniungis.</p><p>Blant dem vil onkelen min være, både på grunn av sine egne bøker og dine. Desto heller tar jeg på meg det du ber om, ja, jeg krever å få gjøre det.</p></div>
+<div class="par" data-del="IV"><p lang="la">Erat Miseni classemque imperio praesens regebat.</p><p>Han var i Misenum og hadde selv kommandoen over flåten.</p></div>
+<div class="par"><p lang="la">Nonum Kal. Septembres hora fere septima mater mea indicat ei apparere nubem inusitata et magnitudine et specie.</p><p>Den 24. august, omtrent klokken ett, sa moren min til ham at det var kommet til syne en sky med uvanlig størrelse og form.</p></div>
+<div class="par" data-del="V"><p lang="la">Usus ille sole, mox frigida, gustaverat iacens studebatque; poscit soleas, ascendit locum ex quo maxime miraculum illud conspici poterat.</p><p>Han hadde solt seg, badet kaldt og spist litt liggende, og nå satt han med bøkene. Han ba om sandalene sine og gikk opp til et sted der underet kunne sees best.</p></div>
+<div class="par"><p lang="la">Nubes – incertum procul intuentibus ex quo monte; Vesuvium fuisse postea cognitum est – oriebatur, cuius similitudinem et formam non alia magis arbor quam pinus expresserit.</p><p>En sky steg opp. På avstand var det usikkert hvilket fjell den kom fra, og først senere fikk vi vite at det var Vesuv. Formen lignet mest av alt på en pinje.</p></div>
+<div class="par" data-del="VI"><p lang="la">Nam longissimo velut trunco elata in altum quibusdam ramis diffundebatur,</p><p>For den ble løftet høyt opp som på en svært lang stamme og bredte seg så ut i noe som lignet greiner.</p></div>
+<div class="par"><p lang="la">credo quia recenti spiritu evecta, dein senescente eo destituta aut etiam pondere suo victa in latitudinem vanescebat,</p><p>Jeg tror den først ble drevet opp av et ferskt lufttrykk. Da trykket avtok, mistet den kraften eller ble overvunnet av sin egen vekt og løste seg opp i bredden.</p></div>
+<div class="par"><p lang="la">candida interdum, interdum sordida et maculosa prout terram cineremve sustulerat.</p><p>Noen ganger var den hvit, andre ganger skitten og flekkete, alt etter om den hadde tatt med seg jord eller aske.</p></div>
+<div class="par" data-del="VII"><p lang="la">Magnum propiusque noscendum ut eruditissimo viro visum.</p><p>Lærd som han var, syntes han at dette var viktig og måtte undersøkes på nærmere hold.</p></div>
+<div class="par"><p lang="la">Iubet liburnicam aptari; mihi si venire una vellem facit copiam; respondi studere me malle, et forte ipse quod scriberem dederat.</p><p>Han lot gjøre klar et lett skip og sa at jeg kunne bli med om jeg ville. Jeg svarte at jeg heller ville studere, og tilfeldigvis var det han selv som hadde gitt meg skriveoppgaven.</p></div>
+<div class="par" data-del="VIII"><p lang="la">Egrediebatur domo; accipit codicillos Rectinae Tasci imminenti periculo exterritae – nam villa eius subiacebat, nec ulla nisi navibus fuga –: ut se tanto discrimini eriperet orabat.</p><p>Da han var på vei ut av huset, fikk han et brev fra Rectina, kona til Tascius. Hun var vettskremt av faren som truet, for huset hennes lå under fjellet, og eneste fluktvei var med skip. Hun ba ham redde henne fra den store faren.</p></div>
+<div class="par" data-del="IX"><p lang="la">Vertit ille consilium et quod studioso animo incohaverat obit maximo.</p><p>Da endret han planen. Det han hadde begynt på som forsker, fullførte han som helt.</p></div>
+<div class="par"><p lang="la">Deducit quadriremes, ascendit ipse non Rectinae modo sed multis – erat enim frequens amoenitas orae – laturus auxilium.</p><p>Han satte ut krigsskip med fire rorekker og gikk selv om bord for å hjelpe ikke bare Rectina, men mange, for den vakre kysten var tett befolket.</p></div>
+<div class="par" data-del="X"><p lang="la">Properat illuc unde alii fugiunt, rectumque cursum recta gubernacula in periculum tenet</p><p>Han skyndte seg dit andre flyktet fra, og styrte rett mot faren.</p></div>
+<div class="par"><p lang="la">adeo solutus metu, ut omnes illius mali motus omnes figuras ut deprenderat oculis dictaret enotaretque.</p><p>Så fri for frykt var han at han dikterte og fikk skrevet ned alle katastrofens bevegelser og former etter hvert som han så dem.</p></div>
+<div class="par" data-del="XI"><p lang="la">Iam navibus cinis incidebat, quo propius accederent, calidior et densior; iam pumices etiam nigrique et ambusti et fracti igne lapides;</p><p>Nå falt det aske over skipene, varmere og tettere jo nærmere de kom. Så kom det også pimpstein og svarte steiner, svidd og sprukket av ilden.</p></div>
+<div class="par"><p lang="la">iam vadum subitum ruinaque montis litora obstantia.</p><p>Plutselig var det grunt, og ras fra fjellet sperret strendene.</p></div>
+<div class="par"><p lang="la">Cunctatus paulum an retro flecteret, mox gubernatori ut ita faceret monenti «Fortes» inquit «fortuna iuvat: Pomponianum pete.»</p><p>Han nølte litt og lurte på om han skulle snu. Så sa han til styrmannen, som rådet ham til det: «Lykken hjelper de modige. Styr mot Pomponianus!»</p></div>
+<div class="par" data-del="XII"><p lang="la">Stabiis erat diremptus sinu medio – nam sensim circumactis curvatisque litoribus mare infunditur –;</p><p>Pomponianus var i Stabiae, på den andre siden av bukta, for der skjærer havet seg inn mens kysten svinger mykt rundt.</p></div>
+<div class="par"><p lang="la">ibi quamquam nondum periculo appropinquante, conspicuo tamen et cum cresceret proximo, sarcinas contulerat in naves, certus fugae si contrarius ventus resedisset.</p><p>Faren var ennå ikke kommet dit, men den var synlig, og vokste den, ville den være nær. Derfor hadde han lastet eiendelene om bord i skipene og var fast bestemt på å flykte så snart motvinden la seg.</p></div>
+<div class="par"><p lang="la">Quo tunc avunculus meus secundissimo invectus, complectitur trepidantem consolatur hortatur,</p><p>Den samme vinden var den beste medvind for onkelen min. Han kom inn, omfavnet den skjelvende mannen, trøstet ham og ga ham mot.</p></div>
+<div class="par"><p lang="la">utque timorem eius sua securitate leniret, deferri in balineum iubet; lotus accubat cenat, aut hilaris aut – quod aeque magnum – similis hilari.</p><p>For å dempe frykten hans med sin egen ro ba han om å bli ført til badet. Etter badet la han seg til bords og spiste, i godt humør eller, noe som er like stort, som om han var i godt humør.</p></div>
+<div class="par" data-del="XIII"><p lang="la">Interim e Vesuvio monte pluribus locis latissimae flammae altaque incendia relucebant, quorum fulgor et claritas tenebris noctis excitabatur.</p><p>Imens lyste brede flammer og høye branner flere steder på Vesuv, og nattemørket gjorde skinnet enda sterkere.</p></div>
+<div class="par"><p lang="la">Ille agrestium trepidatione ignes relictos desertasque villas per solitudinem ardere in remedium formidinis dictitabat.</p><p>For å dempe frykten sa han gang på gang at det var bål som bøndene hadde forlatt i redselen, og tomme hus som brant der ingen lenger var.</p></div>
+<div class="par"><p lang="la">Tum se quieti dedit et quievit verissimo quidem somno; nam meatus animae, qui illi propter amplitudinem corporis gravior et sonantior erat, ab iis qui limini obversabantur audiebatur.</p><p>Så la han seg til å hvile, og han sov virkelig. Pusten hans, som var tung og høylytt fordi han var så kraftig, ble hørt av dem som gikk forbi døra.</p></div>
+<div class="par" data-del="XIV"><p lang="la">Sed area ex qua diaeta adibatur ita iam cinere mixtisque pumicibus oppleta surrexerat, ut si longior in cubiculo mora, exitus negaretur.</p><p>Men gårdsplassen utenfor rommet var nå så full av aske og pimpstein at han ikke ville ha kommet seg ut om han var blitt lenger på soverommet.</p></div>
+<div class="par"><p lang="la">Excitatus procedit, seque Pomponiano ceterisque qui pervigilaverant reddit.</p><p>Han ble vekket, gikk ut og sluttet seg til Pomponianus og de andre, som hadde våket hele natta.</p></div>
+<div class="par" data-del="XV"><p lang="la">In commune consultant, intra tecta subsistant an in aperto vagentur.</p><p>Sammen drøftet de om de skulle bli inne eller gå omkring ute i det fri.</p></div>
+<div class="par"><p lang="la">Nam crebris vastisque tremoribus tecta nutabant, et quasi emota sedibus suis nunc huc nunc illuc abire aut referri videbantur.</p><p>For husene svaiet av hyppige og voldsomme skjelv og så ut til å gli fram og tilbake, som om de var revet løs fra grunnen.</p></div>
+<div class="par" data-del="XVI"><p lang="la">Sub dio rursus quamquam levium exesorumque pumicum casus metuebatur, quod tamen periculorum collatio elegit;</p><p>Ute i det fri var de derimot redde for pimpsteinen som falt, selv om den var lett og porøs. Da de veide farene mot hverandre, valgte de likevel det siste.</p></div>
+<div class="par"><p lang="la">et apud illum quidem ratio rationem, apud alios timorem timor vicit.</p><p>Hos ham var det ett argument som vant over et annet, hos de andre én frykt som vant over en annen.</p></div>
+<div class="par"><p lang="la">Cervicalia capitibus imposita linteis constringunt; id munimentum adversus incidentia fuit.</p><p>De la puter på hodet og bandt dem fast med tøystykker. Det var vernet deres mot alt som falt.</p></div>
+<div class="par" data-del="XVII"><p lang="la">Iam dies alibi, illic nox omnibus noctibus nigrior densiorque; quam tamen faces multae variaque lumina solvebant.</p><p>Andre steder var det dag nå, men der var det natt, svartere og tettere enn alle netter, bare brutt av mange fakler og andre lys.</p></div>
+<div class="par"><p lang="la">Placuit egredi in litus, et ex proximo adspicere, ecquid iam mare admitteret; quod adhuc vastum et adversum permanebat.</p><p>De bestemte seg for å gå ned til stranda og se på nært hold om det gikk an å komme ut på havet. Men det var fortsatt vilt og imot dem.</p></div>
+<div class="par" data-del="XVIII"><p lang="la">Ibi super abiectum linteum recubans semel atque iterum frigidam aquam poposcit hausitque.</p><p>Der la han seg ned på et seil som var bredt ut, ba om kaldt vann et par ganger og drakk.</p></div>
+<div class="par"><p lang="la">Deinde flammae flammarumque praenuntius odor sulpuris alios in fugam vertunt, excitant illum.</p><p>Så kom flammene, og svovellukten som varslet dem. Den drev de andre på flukt og fikk ham til å reise seg.</p></div>
+<div class="par" data-del="XIX"><p lang="la">Innitens servolis duobus assurrexit et statim concidit,</p><p>Støttet på to unge slaver kom han seg opp og falt straks sammen.</p></div>
+<div class="par"><p lang="la">ut ego colligo, crassiore caligine spiritu obstructo, clausoque stomacho qui illi natura invalidus et angustus et frequenter aestuans erat.</p><p>Jeg tror at den tykke røyken hindret pusten og stengte luftrøret, som hos ham fra naturen av var svakt og trangt og ofte betent.</p></div>
+<div class="par" data-del="XX"><p lang="la">Ubi dies redditus – is ab eo quem novissime viderat tertius –, corpus inventum integrum illaesum opertumque ut fuerat indutus:</p><p>Da dagslyset kom tilbake, den tredje dagen etter den siste han hadde sett, ble kroppen funnet hel og uskadd, i de klærne han hadde hatt på.</p></div>
+<div class="par"><p lang="la">habitus corporis quiescenti quam defuncto similior.</p><p>Han lignet mer på en som sov enn på en død.</p></div>
+<div class="par" data-del="XXI"><p lang="la">Interim Miseni ego et mater – sed nihil ad historiam, nec tu aliud quam de exitu eius scire voluisti. Finem ergo faciam.</p><p>Imens var mor og jeg i Misenum. Men det har ingenting med historien å gjøre, og du ville bare vite hvordan han døde. Derfor slutter jeg her.</p></div>
+<div class="par" data-del="XXII"><p lang="la">Unum adiciam, omnia me quibus interfueram quaeque statim, cum maxime vera memorantur, audieram, persecutum.</p><p>Én ting vil jeg legge til: Jeg har fortalt alt jeg selv var med på, og det jeg hørte straks etterpå, når det som fortelles, er mest sant.</p></div>
+<div class="par"><p lang="la">Tu potissima excerpes; aliud est enim epistulam aliud historiam, aliud amico aliud omnibus scribere. Vale.</p><p>Du får velge ut det viktigste. For det er én ting å skrive et brev og en annen å skrive historie, én ting å skrive til en venn og en annen å skrive til alle. Farvel.</p></div>
+<p class="kilde">Epistulae 6.16, hele brevet</p>
+</div>
+</article>
+
+<article class="brev" id="plinius-620">
+<header>
+<h2>Plinius til Tacitus: flukten fra Misenum</h2>
+<p class="sted">Omkring 107 e.Kr., om hendelser i år 79</p>
+<p class="bakgrunn">Tacitus ville høre mer, og nå forteller Plinius hva han selv opplevde. Han var sytten år og ble igjen i Misenum med moren sin, omtrent tre mil fra Vesuv, da onkelen seilte av sted.</p>
+</header>
+<div class="tekst">
+<div class="par hilsen"><p lang="la">C. Plinius Tacito suo s.</p><p>Gaius Plinius hilser sin Tacitus.</p></div>
+<div class="par" data-del="I"><p lang="la">Ais te adductum litteris quas exigenti tibi de morte avunculi mei scripsi, cupere cognoscere,</p><p>Du sier at brevet jeg skrev da du ba meg fortelle om onkelens død, har gitt deg lyst til å vite mer.</p></div>
+<div class="par"><p lang="la">quos ego Miseni relictus – id enim ingressus abruperam – non solum metus verum etiam casus pertulerim.</p><p>Du vil høre hva jeg fryktet, og hva jeg opplevde da jeg ble igjen i Misenum, for der brøt jeg av fortellingen.</p></div>
+<div class="par"><p lang="la">«Quamquam animus meminisse horret, ... incipiam.»</p><p>«Skjønt sinnet grøsser ved minnet, vil jeg begynne.»</p></div>
+<div class="par" data-del="II"><p lang="la">Profecto avunculo ipse reliquum tempus studiis – ideo enim remanseram – impendi; mox balineum cena somnus inquietus et brevis.</p><p>Da onkel hadde dratt, brukte jeg resten av tiden på studiene, for det var derfor jeg var blitt igjen. Så ble det bad, middag og en kort og urolig søvn.</p></div>
+<div class="par" data-del="III"><p lang="la">Praecesserat per multos dies tremor terrae, minus formidolosus quia Campaniae solitus;</p><p>I mange dager hadde jorda skjelvet. Det skremte oss ikke så mye, for det er vanlig i Campania.</p></div>
+<div class="par"><p lang="la">illa vero nocte ita invaluit, ut non moveri omnia sed verti crederentur.</p><p>Men den natta ble det så kraftig at alt ikke bare så ut til å riste, men til å velte.</p></div>
+<div class="par" data-del="IV"><p lang="la">Irrupit cubiculum meum mater; surgebam invicem, si quiesceret excitaturus.</p><p>Mor styrtet inn på soverommet mitt. Jeg var selv i ferd med å stå opp for å vekke henne om hun sov.</p></div>
+<div class="par"><p lang="la">Resedimus in area domus, quae mare a tectis modico spatio dividebat.</p><p>Vi satte oss på gårdsplassen, et lite stykke åpen grunn mellom huset og havet.</p></div>
+<div class="par" data-del="V"><p lang="la">Dubito, constantiam vocare an imprudentiam debeam – agebam enim duodevicensimum annum –:</p><p>Jeg vet ikke om jeg skal kalle det fatning eller uforstand, for jeg var bare sytten år:</p></div>
+<div class="par"><p lang="la">posco librum Titi Livi, et quasi per otium lego atque etiam ut coeperam excerpo.</p><p>Jeg ba om en bok av Titus Livius, leste som om jeg hadde god tid, og fortsatte til og med å skrive utdrag, slik jeg hadde begynt på.</p></div>
+<div class="par"><p lang="la">Ecce amicus avunculi qui nuper ad eum ex Hispania venerat, ut me et matrem sedentes, me vero etiam legentem videt, illius patientiam securitatem meam corripit.</p><p>Da kom en venn av onkel som nylig var kommet til ham fra Spania. Han så mor og meg sitte der, og meg til og med lese, og skjelte oss ut, henne for tålmodigheten og meg for sorgløsheten.</p></div>
+<div class="par"><p lang="la">Nihilo segnius ego intentus in librum.</p><p>Jeg var like opptatt av boka for det.</p></div>
+<div class="par" data-del="VI"><p lang="la">Iam hora diei prima, et adhuc dubius et quasi languidus dies.</p><p>Nå var det morgen, men lyset var fortsatt svakt og liksom matt.</p></div>
+<div class="par"><p lang="la">Iam quassatis circumiacentibus tectis, quamquam in aperto loco, angusto tamen, magnus et certus ruinae metus.</p><p>Husene rundt oss var alt skadet av rystelsene. Vi var ute i det fri, men plassen var trang, og vi hadde god grunn til å frykte at de ville rase.</p></div>
+<div class="par" data-del="VII"><p lang="la">Tum demum excedere oppido visum; sequitur vulgus attonitum, quodque in pavore simile prudentiae, alienum consilium suo praefert,</p><p>Først da bestemte vi oss for å forlate byen. En forferdet folkemengde fulgte etter. I panikk ligner det på klokskap å følge andres plan framfor sin egen.</p></div>
+<div class="par"><p lang="la">ingentique agmine abeuntes premit et impellit.</p><p>I en enorm flokk presset og skjøv de oss framover.</p></div>
+<div class="par" data-del="VIII"><p lang="la">Egressi tecta consistimus. Multa ibi miranda, multas formidines patimur.</p><p>Da vi var forbi husene, stanset vi. Der så vi mye underlig og mye skremmende.</p></div>
+<div class="par"><p lang="la">Nam vehicula quae produci iusseramus, quamquam in planissimo campo, in contrarias partes agebantur, ac ne lapidibus quidem fulta in eodem vestigio quiescebant.</p><p>Vognene vi hadde fått kjørt fram, trillet hit og dit enda bakken var helt flat, og de sto ikke stille selv når vi la steiner under hjulene.</p></div>
+<div class="par" data-del="IX"><p lang="la">Praeterea mare in se resorberi et tremore terrae quasi repelli videbamus. Certe processerat litus, multaque animalia maris siccis harenis detinebat.</p><p>Dessuten så vi at havet ble sugd tilbake, som om jordskjelvet drev det bort. Stranda var i hvert fall blitt bredere, og mange sjødyr lå igjen på den tørre sanden.</p></div>
+<div class="par"><p lang="la">Ab altero latere nubes atra et horrenda, ignei spiritus tortis vibratisque discursibus rupta, in longas flammarum figuras dehiscebat; fulguribus illae et similes et maiores erant.</p><p>På den andre siden var det en svart og fryktelig sky, revet opp av ild som skjøt i buktende og sitrende glimt. Den åpnet seg i lange flammer som lignet lyn, men var større.</p></div>
+<div class="par" data-del="X"><p lang="la">Tum vero idem ille ex Hispania amicus acrius et instantius «Si frater» inquit «tuus, tuus avunculus vivit, vult esse vos salvos; si periit, superstites voluit. Proinde quid cessatis evadere?»</p><p>Da sa den samme vennen fra Spania, skarpere og mer innstendig: «Hvis broren din, onkelen din, lever, vil han at dere skal berges. Er han død, ville han at dere skulle overleve. Hvorfor nøler dere da med å flykte?»</p></div>
+<div class="par"><p lang="la">Respondimus non commissuros nos ut de salute illius incerti nostrae consuleremus.</p><p>Vi svarte at vi ikke kunne tenke på vår egen redning så lenge vi ikke visste om han var i live.</p></div>
+<div class="par" data-del="XI"><p lang="la">Non moratus ultra proripit se effusoque cursu periculo aufertur.</p><p>Han ventet ikke lenger, men satte av sted og løp fra faren så fort han kunne.</p></div>
+<div class="par"><p lang="la">Nec multo post illa nubes descendere in terras, operire maria; cinxerat Capreas et absconderat, Miseni quod procurrit abstulerat.</p><p>Kort etter senket skyen seg over land og dekket havet. Den hadde alt omsluttet og skjult Capri og tatt neset ved Misenum bort fra synet.</p></div>
+<div class="par" data-del="XII"><p lang="la">Tum mater orare hortari iubere, quoquo modo fugerem; posse enim iuvenem, se et annis et corpore gravem bene morituram, si mihi causa mortis non fuisset.</p><p>Da ba mor meg, oppfordret meg og befalte meg å flykte på den måten jeg kunne. Jeg som var ung, kunne klare det. Selv var hun tung av alder og kropp og ville dø i fred, bare hun ikke ble årsak til min død.</p></div>
+<div class="par"><p lang="la">Ego contra salvum me nisi una non futurum; dein manum eius amplexus addere gradum cogo. Paret aegre incusatque se, quod me moretur.</p><p>Jeg svarte at jeg ikke ville berge meg uten henne. Så grep jeg hånden hennes og tvang henne til å gå fortere. Hun adlød motvillig og bebreidet seg selv for at hun sinket meg.</p></div>
+<div class="par" data-del="XIII"><p lang="la">Iam cinis, adhuc tamen rarus. Respicio: densa caligo tergis imminebat, quae nos torrentis modo infusa terrae sequebatur.</p><p>Nå falt det aske, men ennå bare litt. Jeg så meg tilbake: Et tett mørke hang over oss bakfra og fulgte etter som en elv som flommet utover jorda.</p></div>
+<div class="par"><p lang="la">«Deflectamus» inquam «dum videmus, ne in via strati comitantium turba in tenebris obteramur.»</p><p>«La oss gå av veien mens vi ennå ser», sa jeg, «så vi ikke blir veltet over ende og tråkket i hjel av folkemengden i mørket.»</p></div>
+<div class="par" data-del="XIV"><p lang="la">Vix consideramus, et nox – non qualis illunis aut nubila, sed qualis in locis clausis lumine exstincto.</p><p>Vi hadde så vidt satt oss da natta kom, ikke som en natt uten måne eller med skyer, men som i et lukket rom når lyset er slokket.</p></div>
+<div class="par"><p lang="la">Audires ululatus feminarum, infantum quiritatus, clamores virorum;</p><p>Du kunne høre kvinner som hylte, småbarn som skrek, og menn som ropte.</p></div>
+<div class="par"><p lang="la">alii parentes alii liberos alii coniuges vocibus requirebant, vocibus noscitabant;</p><p>Noen ropte etter foreldrene sine, andre etter barna, andre etter ektefellen, og prøvde å kjenne dem igjen på stemmen.</p></div>
+<div class="par"><p lang="la">hi suum casum, illi suorum miserabantur; erant qui metu mortis mortem precarentur;</p><p>Noen klaget over sin egen skjebne, andre over sine næres. Noen var så redde for døden at de ba om å få dø.</p></div>
+<div class="par" data-del="XV"><p lang="la">multi ad deos manus tollere, plures nusquam iam deos ullos aeternamque illam et novissimam noctem mundo interpretabantur.</p><p>Mange løftet hendene mot gudene. Enda flere mente at det ikke lenger fantes noen guder, og at dette var den evige og siste natta for verden.</p></div>
+<div class="par"><p lang="la">Nec defuerunt qui fictis mentitisque terroribus vera pericula augerent. Aderant qui Miseni illud ruisse illud ardere falso sed credentibus nuntiabant.</p><p>Det manglet heller ikke på folk som gjorde de virkelige farene større med oppdiktede redsler. Noen meldte at ett hus i Misenum hadde rast og et annet brant. Det var ikke sant, men de ble trodd.</p></div>
+<div class="par" data-del="XVI"><p lang="la">Paulum reluxit, quod non dies nobis, sed adventantis ignis indicium videbatur.</p><p>Det lysnet litt, men for oss så det ikke ut som dagen. Det virket som et varsel om at ilden kom.</p></div>
+<div class="par"><p lang="la">Et ignis quidem longius substitit; tenebrae rursus cinis rursus, multus et gravis.</p><p>Ilden stanset riktignok et stykke unna. Så ble det mørkt igjen, og asken falt igjen, mye og tung.</p></div>
+<div class="par"><p lang="la">Hunc identidem assurgentes excutiebamus; operti alioqui atque etiam oblisi pondere essemus.</p><p>Gang på gang reiste vi oss og ristet den av. Ellers ville vi ha blitt dekket og til og med knust av vekten.</p></div>
+<div class="par" data-del="XVII"><p lang="la">Possem gloriari non gemitum mihi, non vocem parum fortem in tantis periculis excidisse,</p><p>Jeg kunne ha skrytt av at jeg i så stor fare ikke ga fra meg et stønn eller et feigt ord.</p></div>
+<div class="par"><p lang="la">nisi me cum omnibus, omnia mecum perire misero, magno tamen mortalitatis solacio credidissem.</p><p>Men det var fordi jeg trodde at jeg gikk under sammen med alt, og alt med meg. Det var en stusslig, men likevel stor trøst for et dødelig menneske.</p></div>
+<div class="par" data-del="XVIII"><p lang="la">Tandem illa caligo tenuata quasi in fumum nebulamve discessit; mox dies verus; sol etiam effulsit, luridus tamen qualis esse cum deficit solet.</p><p>Endelig ble mørket tynnere og forsvant som røyk eller tåke. Snart ble det virkelig dag, og sola skinte til og med, men gulblek, slik den pleier å være under en formørkelse.</p></div>
+<div class="par"><p lang="la">Occursabant trepidantibus adhuc oculis mutata omnia altoque cinere tamquam nive obducta.</p><p>Øynene våre flakket fortsatt av redsel, og alt de møtte, var forandret og dekket av dyp aske som av snø.</p></div>
+<div class="par" data-del="XIX"><p lang="la">Regressi Misenum curatis utcumque corporibus suspensam dubiamque noctem spe ac metu exegimus.</p><p>Vi gikk tilbake til Misenum, stelte oss så godt vi kunne, og tilbrakte en urolig og uviss natt mellom håp og frykt.</p></div>
+<div class="par"><p lang="la">Metus praevalebat; nam et tremor terrae perseverabat, et plerique lymphati terrificis vaticinationibus et sua et aliena mala ludificabantur.</p><p>Frykten var sterkest. Jorda skalv fortsatt, og mange som var gått fra vettet, drev gjøn med både sine egne og andres ulykker ved å komme med grufulle spådommer.</p></div>
+<div class="par" data-del="XX"><p lang="la">Nobis tamen ne tunc quidem, quamquam et expertis periculum et exspectantibus, abeundi consilium, donec de avunculo nuntius.</p><p>Men ikke engang da, enda vi hadde opplevd faren og ventet mer, tenkte vi på å dra før vi hadde fått vite noe om onkel.</p></div>
+<div class="par"><p lang="la">Haec nequaquam historia digna non scripturus leges et tibi scilicet qui requisisti imputabis, si digna ne epistula quidem videbuntur. Vale.</p><p>Dette er slett ikke verdig et historieverk, og du kommer til å lese det uten tanke på å skrive om det. Og synes du ikke det er verdt et brev engang, får du skylde på deg selv, siden du ba om det. Farvel.</p></div>
+<p class="kilde">Epistulae 6.20, hele brevet</p>
 </div>
 </article>
 
@@ -209,8 +654,8 @@
 </main>
 <footer>
 <p>De latinske tekstene er hentet fra <a href="https://github.com/PerseusDL/canonical-latinLit">Perseus Digital Library</a> og brukes under lisensen <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.no">CC BY-SA 4.0</a>. Store bokstaver, tegnsetting og åpenbare skannefeil er rettet. Romertallene viser avsnittene i de vanlige utgavene.</p>
-<p>Oversettelsene og innledningene er skrevet av Claude for denne siden og er ikke kvalitetssikret av en latinist. Datoene for Ciceros brev følger den romerske kalenderen slik den var før Cæsars reform.</p>
+<p>Oversettelsene og innledningene er skrevet av Claude for denne siden og er ikke kvalitetssikret av en latinist. Datoene for Ciceros brev og taler følger den romerske kalenderen slik den var før Cæsars reform.</p>
 </footer>
-<script src="les.js?v=2"></script>
+<script src="les.js?v=3"></script>
 </body>
 </html>

@@ -1,6 +1,6 @@
 # Romersk historie
 
-index.html er leselista, som lagres i Neon. les.html har romerske tekster på latin og norsk.
+index.html er leselista, som lagres i Neon. les.html har romerske brev og taler på latin og norsk.
 
 Siden er ren HTML, CSS og JavaScript uten byggesteg, og publiseres med GitHub Pages fra roten av main. VMscheduler henter den inn under /romerskhistorie/ med en rewrite, og der går innloggingen via /romerskhistorie/auth/.
 
