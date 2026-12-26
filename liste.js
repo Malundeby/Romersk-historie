@@ -1,12 +1,14 @@
 // Adressene er offentlige. Tilgangen styres av innlogging og regler i databasen.
 const VERT='ep-quiet-wave-bhve8iog', SONE='c-10.eu-central-1.aws.neon.tech/neondb';
-const AUTH=`https://${VERT}.neonauth.${SONE}/auth`, DATA=`https://${VERT}.apirest.${SONE}/rest/v1/bok`;
+// På VMscheduler går innloggingen via samme domene, slik at Safari godtar informasjonskapselen.
+const VM=location.hostname==='vmscheduler.vercel.app';
+const AUTH=VM?'/romerskhistorie/auth':`https://${VERT}.neonauth.${SONE}/auth`, DATA=`https://${VERT}.apirest.${SONE}/rest/v1/bok`;
 const NAVN={lest:'Lest',leser:'Leser nå',vil_lese:'Vil lese'};
 const $=id=>document.getElementById(id);
 let boker=[], filter='alle', token='', utloper=0;
 
 async function auth(sti,data){
-  return fetch(`${AUTH}/${sti}`,{method:data?'POST':'GET',credentials:'include',
+  return fetch(`${AUTH}/${sti}${VM?'/':''}`,{method:data?'POST':'GET',credentials:'include',
     headers:data?{'Content-Type':'application/json'}:{},body:data?JSON.stringify(data):undefined});
 }
 class Utlogget extends Error{}

@@ -130,11 +130,6 @@
 <p>De latinske tekstene er hentet fra <a href="https://github.com/PerseusDL/canonical-latinLit">Perseus Digital Library</a> og brukes under lisensen <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.no">CC BY-SA 4.0</a>. Store bokstaver, tegnsetting og åpenbare skannefeil er rettet. Utelatt tekst er merket med […].</p>
 <p>Oversettelsene og innledningene er skrevet av Claude for denne siden og er ikke kvalitetssikret av en latinist. Datoene for Ciceros brev følger den romerske kalenderen slik den var før Cæsars reform.</p>
 </footer>
-<script>
-const rot=document.documentElement,knapper=document.querySelectorAll('.valg button');
-function vis(v){rot.dataset.vis=v;knapper.forEach(k=>k.setAttribute('aria-pressed',k.dataset.v===v));try{localStorage.setItem('vis',v)}catch(e){}}
-knapper.forEach(k=>k.addEventListener('click',()=>vis(k.dataset.v)));
-try{const v=localStorage.getItem('vis');if(['begge','latin','norsk'].includes(v))vis(v)}catch(e){}
-</script>
+<script src="les.js"></script>
 </body>
 </html>
