@@ -1,1 +1,7 @@
-# Romersk-historie
+# Romersk historie
+
+index.html er leselista, som lagres i Neon. les.html har romerske tekster på latin og norsk.
+
+Siden er ren HTML, CSS og JavaScript uten byggesteg, og publiseres med GitHub Pages fra roten av main.
+
+Latinsk tekst: Perseus Digital Library, CC BY-SA 4.0. Skrifter: Alegreya og Alegreya Sans, se lisensene i mappen fonter.
