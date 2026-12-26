@@ -37,6 +37,13 @@ a{color:var(--lenke)}
 
 .oversikt{background:var(--sort);padding:1rem var(--kant)}
 .oversikt ol{list-style:none}
+.sorter{display:flex;gap:1.5rem;margin-bottom:.5rem}
+.sorter button{font:400 1.0625rem "Alegreya Sans",sans-serif;color:#d9cfcb;background:none;border:0;border-bottom:4px solid transparent;padding:.6rem 0 .4rem;cursor:pointer}
+.sorter button[aria-pressed=true]{color:#fff;font-weight:700;border-color:var(--oker)}
+.av{font:400 1.0625rem "Alegreya Sans",sans-serif;color:#d9cfcb;margin-left:.5rem}
+.oversikt .per .av{display:none}
+.gruppe{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 2rem;padding:1.1rem 0 .4rem}
+.gruppe b{font:600 1.375rem Cinzel,Georgia,serif;color:#f6cf73}
 .oversikt li+li{border-top:1px solid #7a5a24}
 .oversikt a{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 2rem;padding:.75rem 0;color:#fff;text-decoration:none;font-size:1.375rem}
 .oversikt a:hover span:first-child{text-decoration:underline;text-underline-offset:.2em}
@@ -114,3 +121,4 @@ footer p+p{margin-top:.75rem}
 .forfatter .tittel{grid-column:1/-1;margin-bottom:.3rem}
 .forfatter li select{width:9rem}
 }
+@media(max-width:44rem){.av{display:block;margin:0}}
