@@ -1,0 +1,92 @@
+html{--fs:1.25rem;scroll-behavior:auto}
+html,body{height:100%;overflow:hidden;overscroll-behavior:none}
+body{height:100dvh;display:flex;flex-direction:column;background:linear-gradient(var(--slor),var(--slor)),url(bilder/marmor.webp) center/cover}
+.skjult{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+button,select{touch-action:manipulation}
+.topp,.bunn,.lyd{flex:none;font:400 1.0625rem/1.3 "Alegreya Sans",sans-serif}
+.topp{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:.5rem 1rem;padding:max(.35rem,env(safe-area-inset-top)) max(1rem,env(safe-area-inset-right)) .35rem max(1rem,env(safe-area-inset-left))}
+.topp h1{margin:0;font:600 1.0625rem/1.3 Cinzel,Georgia,serif;text-align:center}
+.topp a,.topp button,.bunn button{display:inline-flex;align-items:center;min-height:2.75rem;color:var(--tekst);text-decoration:none;background:none;border:0;padding:0 .5rem;cursor:pointer}
+.topp a{justify-self:start;padding-left:0}
+.topp a::before{content:"←";margin-right:.45rem}
+.topp a:hover,.topp button:hover,.bunn button:hover:not(:disabled){color:var(--rod)}
+.topp [aria-expanded=true]{color:var(--rod);font-weight:700}
+.verk{justify-self:end;display:flex;gap:.25rem}
+.bunn{display:flex;justify-content:space-between;align-items:center;gap:1rem;width:100%;max-width:76rem;margin:0 auto;padding:.15rem max(1rem,env(safe-area-inset-right)) max(.25rem,env(safe-area-inset-bottom)) max(1rem,env(safe-area-inset-left))}
+.bunn button{min-width:5.5rem;padding:0;font-weight:700}
+.bunn #neste{justify-content:flex-end}
+.bunn button:disabled{opacity:.35;cursor:default}
+.bunn p{text-align:center;font-variant-numeric:tabular-nums}
+
+/* Boka */
+#scene{position:relative;flex:1;min-height:0;width:100%;overflow:hidden;touch-action:pan-y pinch-zoom}
+#laster{padding:3rem 1rem;text-align:center}
+.bok3d{position:absolute;perspective:2600px;filter:drop-shadow(0 .35rem .7rem #2b232140)}
+.halv,.blad,.blad>*{position:absolute;top:0;height:100%}
+.halv{width:100%;left:0}
+.to .halv{width:50%}
+.to .halv.h{left:50%}
+.ark{position:absolute;inset:0;background:var(--flate);overflow:hidden}
+.to .v .ark,.to .ark.v{background:linear-gradient(270deg,#2b232126,#2b23210a 4%,transparent 10%) var(--flate)}
+.to .h .ark,.to .ark.h{background:linear-gradient(90deg,#2b232126,#2b23210a 4%,transparent 10%) var(--flate)}
+.topptekst,.sidetall{position:absolute;left:0;right:0;text-align:center;font:400 .9375rem/1 "Alegreya Sans",sans-serif;color:var(--dempet)}
+.topptekst{top:1.1rem}.sidetall{bottom:1rem;font-variant-numeric:tabular-nums}
+.utsnitt{position:absolute;overflow:hidden;overflow:clip}
+.flyt{font-size:var(--fs);line-height:1.5;column-fill:auto;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word;widows:2;orphans:2}
+.maaler{position:absolute;visibility:hidden;left:0;top:0;pointer-events:none}
+.flyt h2{font:600 1.5em/1.2 Cinzel,Georgia,serif;color:var(--rod);text-align:center;padding:1.2em 0 1.1em;break-after:avoid;hyphens:none}
+.flyt p{text-indent:1.3em}
+.flyt p.ny{text-indent:0;margin-top:.75em}
+.flyt h2+p.ny{margin-top:0}
+.flyt p.ny>b{font:600 .78em/1 Cinzel,Georgia,serif;color:var(--bronse);margin-right:.3em}
+.flyt p.vers{text-indent:0;padding:.5em 0 .5em 1.3em;font-size:.95em;hyphens:none}
+.flyt p.mellom{text-indent:0;text-align:center;font-weight:700;padding:.4em 0;break-after:avoid}
+.flyt p.mal>b{background:var(--bronse);color:var(--flate);padding:.15em .35em}
+.flyt .note{position:relative;font:700 .68em/1 "Alegreya Sans",sans-serif;vertical-align:.45em;color:var(--rod);cursor:pointer;text-decoration:none;padding:0 .1em}
+.flyt .note::after{content:"";position:absolute;inset:-.7em -.55em}
+.blad{transform-style:preserve-3d;will-change:transform;left:0;width:100%;transform-origin:0 50%}
+.to .blad{width:50%}
+.to .blad.fram{left:50%}
+.to .blad.bak{transform-origin:100% 50%}
+.blad>*{inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.blad>.bakside{transform:rotateY(180deg)}
+.blad .skygge{position:absolute;inset:0;background:#1d1716;opacity:0;pointer-events:none}
+
+/* Lydbok */
+.lyd{display:grid;grid-template-columns:auto auto minmax(8rem,1fr) auto;align-items:center;gap:.25rem 1.25rem;width:100%;max-width:76rem;margin:0 auto;padding:.5rem 1rem}
+.spill{display:flex;align-items:center;gap:.5rem}
+.spill button:not(.hoved){min-width:2.75rem;min-height:2.75rem;background:none;border:0;cursor:pointer}
+.spill .hoved{min-width:5.5rem;min-height:2.75rem}
+.lyd select{min-height:2.75rem;margin:0;padding:.2rem .5rem;font-size:1.0625rem;background:var(--flate);width:auto;max-width:100%}
+.tid{display:flex;align-items:center;gap:.6rem;font-variant-numeric:tabular-nums}
+.tid input{flex:1;min-width:0;min-height:2.75rem;margin:0;padding:0;border:0;background:none;accent-color:var(--knapp)}
+#lydinfo{grid-column:1/-1;font-size:1rem}
+
+dialog{max-height:min(44rem,calc(100dvh - 2rem));overflow:auto;overscroll-behavior:contain}
+.dhode{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:.75rem}
+.dhode h2{font-size:1.625rem;line-height:1.2;font-weight:600}
+.dhode .lenke{min-height:2.75rem}
+#kapitler details{border-top:1px solid var(--strek)}
+#kapitler summary{padding:.6rem 0;font-size:1.25rem;cursor:pointer}
+#kapitler summary.her{color:var(--rod);font-weight:700}
+.nr{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.9rem,1fr));padding-bottom:.75rem}
+.nr button{min-height:2.75rem;background:none;border:0;cursor:pointer;font:400 1.0625rem "Alegreya Sans",sans-serif;font-variant-numeric:tabular-nums}
+.nr button:hover{background:var(--lys);color:var(--rod)}
+.om{margin-top:1.25rem;font:400 1rem/1.5 "Alegreya Sans",sans-serif;color:var(--dempet)}
+#notetekst{line-height:1.5;overflow-wrap:break-word}
+.storrelse{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.storrelse button{min-height:3.25rem;background:var(--flate);border:1px solid var(--dempet);border-radius:2px;cursor:pointer}
+#mindre{font-size:1rem}#storre{font-size:1.5rem}
+
+@media(max-width:44rem){
+.topp{grid-template-columns:auto 1fr;gap:0}
+.topp h1{display:none}
+.lyd{grid-template-columns:auto minmax(0,1fr) auto;gap:0 .5rem;padding-inline:.75rem}
+.tid{grid-column:1/-1;grid-row:2}
+.lyd #del{width:100%}
+.spill button:not(.hoved){min-width:2.5rem}
+.spill .hoved{min-width:4.75rem;padding-inline:.6rem}
+.spill{gap:0}
+#lydinfo{font-size:.9375rem}
+}
+@media(prefers-color-scheme:dark){.bok3d{filter:drop-shadow(0 .35rem .7rem #0008)}}

@@ -83,6 +83,8 @@ dialog::backdrop{background:#1d171699}
 .sitat h1{font:400 1.125rem/1.5 "Alegreya Sans",sans-serif;color:var(--dempet);margin-top:1rem}
 .oversikt{padding:1.25rem var(--kant) 1.75rem;background:linear-gradient(var(--slor),var(--slor)),url(bilder/marmor.webp) center/cover;box-shadow:0 1px 4px #2b232133}
 .oversikt>*{max-width:78rem;margin-inline:auto}
+.oversikt h2{font-size:1.5625rem;line-height:1.25;font-weight:700;color:var(--rod);padding:.35rem 0}
+.boker{margin-bottom:1.75rem}
 .oversikt li+li{border-top:1px solid #6a5d5838}
 .oversikt a{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 2rem;padding:.7rem 0;color:var(--tekst);text-decoration:none;font-size:1.375rem;line-height:1.4}
 .oversikt a:hover span:first-child{color:var(--rod)}

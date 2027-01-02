@@ -9,3 +9,7 @@ Latinsk tekst: Perseus Digital Library, CC BY-SA 4.0. Skrifter: Alegreya, Alegre
 Søylene og marmoren i mappen bilder er egne 3D bilder laget i Blender.
 
 Registrering av nye brukere er slått av i Neon Auth.
+
+bok.html er en leser som blar side for side. Bøkene ligger som JSON i mappen tekster og åpnes med bok.html?b=meditations, suetonius eller gallerkrigen. Lyden strømmes fra LibriVox på archive.org.
+
+Kilder til bøkene: Marcus Aurelius i George Longs oversettelse, Suetonius i Thomson og Foresters, Cæsar i McDevitte og Bohns. Alle er falt i det fri.
